@@ -1,0 +1,52 @@
+{
+  "sources": [
+    {
+      "id": "ndb1995",
+      "name": "ndb1995's Valenced plugins",
+      "url": "https://raw.githubusercontent.com/ndb1995/valenced-plugins/main/index.json",
+      "priority": 10
+    },
+    {
+      "id": "community",
+      "name": "Valenced Community Plugins",
+      "url": "https://community.valenced.app/index.json",
+      "priority": 20
+    },
+    {
+      "id": "bazinga",
+      "name": "Bazinga Plugins",
+      "url": "https://bleelblep.github.io/bleel-bazinga-repo/index.json",
+      "priority": 30
+    },
+    {
+      "id": "dxckie",
+      "name": "dxckie-cell plugins",
+      "url": "https://dxckie-cell.github.io/valenced-plugins/",
+      "priority": 40
+    },
+    {
+      "id": "axonyum",
+      "name": "Axonyum's Plugins",
+      "url": "https://apollyxnhashed.github.io/Valenced-Plugins/index.json",
+      "priority": 50
+    },
+    {
+      "id": "coder",
+      "name": "coder.gg's Valenced plugins",
+      "url": "https://il1ll.github.io/ValencedPlugins/",
+      "priority": 60
+    },
+    {
+      "id": "mlem",
+      "name": "mlem plugins",
+      "url": "https://67.mlem.my/index.json",
+      "priority": 70
+    },
+    {
+      "id": "freestyle",
+      "name": "Freestyle",
+      "url": "https://yumistra.github.io/Freestyle-Valenced/",
+      "priority": 80
+    }
+  ]
+}
