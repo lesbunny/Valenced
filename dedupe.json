@@ -1,0 +1,52 @@
+{
+  "duplicates": {
+    "thororen.character-counter": {
+      "keep": "bleelblep.char-counter",
+      "reason": "The Bazinga Character Counter includes a reviewable, explicitly confirmed long-message splitting workflow; this is more than the community version's basic input counter."
+    },
+    "bleelblep.picture-links": {
+      "keep": "dxckie.picture-links",
+      "reason": "Picture Links+ covers profile pictures and banners plus server icons and banners. Bazinga's variant includes explicit save/share options, so this is a deliberate choice for broader image coverage."
+    },
+    "bleelblep.text-animation": {
+      "keep": "com.coder.textanimation",
+      "reason": "coder.gg's implementation includes a richer set of typing, deletion and send effects, a liquid cursor, Arabic support and an Android native component."
+    },
+    "dev.nexza.read-all-notifications": {
+      "keep": "dxckie.read-all-plus",
+      "reason": "Read All+ handles both server channels and private DMs, offers separate modes and supports exclusion lists."
+    },
+    "dev.loki-vtx.selectablebios": {
+      "keep": "axonyum.selectable-profiles",
+      "reason": "Selectable Profiles covers display name, pronouns, status and bio, with per-field settings; the duplicate only selects the About Me bio."
+    },
+    "yumistra.silent-leave": {
+      "keep": "com.coder.silent-leave",
+      "reason": "Both add a silent group-DM leave action. Keep coder.gg's implementation, which has a substantially longer release history and publicly reviewable source."
+    },
+    "mlemception.catboxupload": {
+      "keep": "ndb1995.catbox-upload",
+      "reason": "The ndb1995 uploader supports Catbox, Litterbox and Pomf with fallback handling, progress feedback and configurable post-upload behaviour."
+    },
+    "yumistra.server-count": {
+      "keep": "mlemception.counters",
+      "reason": "The mlem counters plugin includes server count and online-friends count, while Server Count only reports server count."
+    },
+    "dxckie.tsundereify": {
+      "keep": "mlemception.styletranslate",
+      "reason": "Style Translate supports several rewrite styles including Tsundere-style alternatives; keep one general-purpose style rewriting plugin."
+    },
+    "dxckie.uwuify": {
+      "keep": "mlemception.styletranslate",
+      "reason": "Style Translate includes uwu-style rewriting alongside several other styles; keep one general-purpose style rewriting plugin."
+    },
+    "palmdevs.message-logger": {
+      "keep": "bleelblep.ghost-log-ng",
+      "reason": "Both log deleted/edited messages. Ghost Log Next Gen adds encrypted storage and saved media."
+    },
+    "yumistra.everything-logger": {
+      "keep": "bleelblep.ghost-log-ng",
+      "reason": "The logging features overlap. Freestyle's own README documents an optional Discord Watch companion that connects outside Discord as a selfbot and may get the account banned; Ghost Log Next Gen is the safer choice for this combined catalogue."
+    }
+  }
+}
