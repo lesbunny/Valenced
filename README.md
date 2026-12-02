@@ -12,7 +12,7 @@ Open **Settings → Valenced → Plugins → settings gear → Add repository**,
 
 - `index.json` follows Valenced's format 1 repository schema.
 - Plugin ZIPs remain hosted by their original publishers. The merged index preserves each publisher's direct download URL, SHA-256 checksum, file size, dependencies and release versions.
-- GitHub Actions refreshes all upstream indexes every six hours, on relevant repository changes, or on manual workflow dispatch.
+- GitHub Actions polls all eight upstream indexes every six hours. Changes to this repo's source list, duplicate rules or builder also trigger a refresh; you can run it manually from the Actions tab.
 - If an upstream index temporarily fails, the last successfully fetched copy is used. On the first run, the workflow requires all eight sources to be reachable before publishing, so it cannot silently create an incomplete catalogue.
 - Versions for identical plugin IDs are merged. Conflicting artifacts for the same ID and version prefer the source order in `sources.json`; channel pointers are recalculated from the merged versions.
 
