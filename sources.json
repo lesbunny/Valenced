@@ -48,5 +48,6 @@
       "url": "https://yumistra.github.io/Freestyle-Valenced/",
       "priority": 80
     }
-  ]
+  ],
+  "refresh_interval_hours": 6
 }
