@@ -1,0 +1,1611 @@
+{
+  "format": 1,
+  "name": "Bazinga Plugins",
+  "description": "bleelblep's Valenced plugins, JS and native.",
+  "plugins": {
+    "bleelblep.char-counter": {
+      "name": "Character Counter",
+      "description": "Counts your message's characters in a square above the message box, and offers to split long ones into several you review and send.",
+      "author": "bleelblep",
+      "icon": "TextIcon",
+      "channels": {
+        "latest": "0.5.7"
+      },
+      "versions": {
+        "0.5.1": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.char-counter@0.5.1.zip",
+          "sha256": "274fa1c4777600249a4784a83d8b49be042fdd329b0a7cb8a9e67141785fe09c",
+          "size": 14179,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=350.4"
+            }
+          }
+        },
+        "0.5.7": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.char-counter@0.5.7.zip",
+          "sha256": "57ddc9ca4990dd4dfc4e9cb7ec2543579f6415e43c365a5d99508787877ca270",
+          "size": 15307,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=350.4"
+            }
+          }
+        }
+      }
+    },
+    "bleelblep.custom-timestamps": {
+      "name": "Custom Timestamps",
+      "description": "Choose how chat timestamps look: calendar, relative, ISO 8601 or your own format.",
+      "author": "bleelblep, Fiery",
+      "channels": {
+        "latest": "1.2.21"
+      },
+      "versions": {
+        "1.2.13": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.custom-timestamps@1.2.13.zip",
+          "sha256": "2a58ecde0e7c632485db912756153a16c5883ee37b1fa7e4ccfbc765411dedd2",
+          "size": 6220,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.2.14": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.custom-timestamps@1.2.14.zip",
+          "sha256": "68c27bcaca1a0a5b23749b097a2e36e033ec9cade65254b44df6c64bd1f264e8",
+          "size": 6387,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.2.15": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.custom-timestamps@1.2.15.zip",
+          "sha256": "23a50a72b148f66e2b9fdceccdefa6d3203c5e55aea6e55028e6b73b89d86cdf",
+          "size": 7502,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.2.21": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.custom-timestamps@1.2.21.zip",
+          "sha256": "545419f3b65e9cfa0c648666c7158e18b1fff5b4637530b4f47950ece1083c85",
+          "size": 8368,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "bleelblep.ghost-log-ng": {
+      "name": "Ghost Log Next Gen",
+      "description": "Ground-up Ghost Log rewrite: encrypted deleted-message log, edit history and saved media.",
+      "author": "bleelblep",
+      "icon": "TrashIcon",
+      "channels": {
+        "latest": "0.4.3"
+      },
+      "versions": {
+        "0.3.1": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.ghost-log-ng@0.3.1.zip",
+          "sha256": "1cdf5b1d1258691686188e59f46ae2400a10452faecb76a8d76a057a6ae76e94",
+          "size": 184427,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.4.3": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.ghost-log-ng@0.4.3.zip",
+          "sha256": "08c356299b1a876c2b2d4830571b64fd87601604405eef60c0503b41d87defcc",
+          "size": 196133,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "bleelblep.hide-call-buttons": {
+      "name": "Hide Call Buttons",
+      "description": "Hides call and video buttons from DMs, user profiles and voice channels.",
+      "author": "bleelblep",
+      "contributors": [
+        "John (https://github.com/janisslsm \"GitHub\")"
+      ],
+      "icon": "PhoneCallIcon",
+      "channels": {
+        "latest": "1.3.12"
+      },
+      "versions": {
+        "1.3.12": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.hide-call-buttons@1.3.12.zip",
+          "sha256": "d08f23b81cf7bf8147b9fc05b7bc9796569e0c1ba3d05e546c9af6c3e06a3280",
+          "size": 6325,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=350.2"
+            }
+          }
+        },
+        "1.3.9": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.hide-call-buttons@1.3.9.zip",
+          "sha256": "f70a574cbf6ce701bdf92697fef05e14921324df274309ac20faa232ff3d5e38",
+          "size": 6059,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=350.2"
+            }
+          }
+        }
+      }
+    },
+    "bleelblep.hide-servers-drawer": {
+      "name": "Hide Servers",
+      "description": "Hide servers, folders or channels from your lists, only on your device.",
+      "author": "bleelblep, blerp",
+      "icon": "EyeSlashIcon",
+      "channels": {
+        "latest": "1.8.14"
+      },
+      "versions": {
+        "1.7.7": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.hide-servers-drawer@1.7.7.zip",
+          "sha256": "2d5c67f7bb6364617ce9a3809b2b4079704e9f30b129befc762aa4d1c09cf162",
+          "size": 17047,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.7.9": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.hide-servers-drawer@1.7.9.zip",
+          "sha256": "03708d39dd21d981be0b4ff0b1332abd37a99778e4949e60b9956479dba2b094",
+          "size": 17603,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.8.12": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.hide-servers-drawer@1.8.12.zip",
+          "sha256": "2aade84398aa45a0c22ce1d97cab48fd8f1d5ecbd6114156e1e339eacb6b5bb2",
+          "size": 21882,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.8.13": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.hide-servers-drawer@1.8.13.zip",
+          "sha256": "275b78b17d7c740113baa6844a56a4ec2470fb9acfaeb8c846a2a13e14558a6b",
+          "size": 22046,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.8.14": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.hide-servers-drawer@1.8.14.zip",
+          "sha256": "d86bb1f244d97010e3b5d381e52e999516368e1dbfe9bc80df5871af1359cb38",
+          "size": 22278,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.8.2": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.hide-servers-drawer@1.8.2.zip",
+          "sha256": "bbee67865795c5ce332720a18794ec12a3c69337330dad1aa9e00f947b82533e",
+          "size": 19435,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.8.7": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.hide-servers-drawer@1.8.7.zip",
+          "sha256": "2806ac33861cf75345c9a78e6a21e5e7097be5b999ae83276a96c5912d55b258",
+          "size": 20126,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.8.9": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.hide-servers-drawer@1.8.9.zip",
+          "sha256": "6b0b7e70e4a5daf0ad75a8155e808753d041110d776f3daee89992d2179a0d4e",
+          "size": 21026,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "bleelblep.live-markdown": {
+      "name": "Live Markdown",
+      "description": "Shows bold, italics, code, spoilers and more styled as you type a message.",
+      "author": "bleelblep",
+      "icon": "TextIcon",
+      "channels": {
+        "latest": "0.3.2"
+      },
+      "versions": {
+        "0.3.0": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.live-markdown@0.3.0.zip",
+          "sha256": "02a22b812864cb11ddd2b9b73b2d03c05cfbfa46e43cbbc77774aad6fb33ec03",
+          "size": 33378,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=350.2"
+            }
+          }
+        },
+        "0.3.1": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.live-markdown@0.3.1.zip",
+          "sha256": "f097814d902443ef474fa5d59595ec344ece6c83e8b5a7fcfe6ae7ca7c184387",
+          "size": 33499,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=350.2"
+            }
+          }
+        },
+        "0.3.2": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.live-markdown@0.3.2.zip",
+          "sha256": "c5833c47e21d2b089ad3140bbdd0000707392c1f2a9ab6f41e87d83188ea06fa",
+          "size": 33779,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=350.2"
+            }
+          }
+        }
+      }
+    },
+    "bleelblep.multi-scrobbler": {
+      "name": "Multi Scrobbler",
+      "description": "Shows what you're playing as your Discord status: from Last.fm, Libre.fm, ListenBrainz, or this phone's music player through the Music Bridge app.",
+      "author": "kmmiio99o, bleelblep",
+      "icon": "MusicIcon",
+      "channels": {
+        "latest": "1.4.0"
+      },
+      "versions": {
+        "1.3.11": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.multi-scrobbler@1.3.11.zip",
+          "sha256": "0f4a9e95a6ca950d6b1f6fa8e75768ab771c1573d6c8f9920b3e53cea14fbbdb",
+          "size": 28292,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.3.12": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.multi-scrobbler@1.3.12.zip",
+          "sha256": "8a8ea293a02fd8b776b14ab761b10ad2a2928b767dec3160f7bd1166d1484587",
+          "size": 31432,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.3.13": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.multi-scrobbler@1.3.13.zip",
+          "sha256": "f8f70c3f77d3f814457a75127be41158a3ae8f3fb673807eac02d9d1a5881c25",
+          "size": 32318,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.4.0": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.multi-scrobbler@1.4.0.zip",
+          "sha256": "9e168ae4ff38e595259e160dacd96881a03c63d5c41219632d4314fbe258347d",
+          "size": 32092,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "bleelblep.new-members": {
+      "name": "New Members",
+      "description": "A sprout next to the names of people who joined the server in the last week, like desktop.",
+      "author": "bleelblep",
+      "icon": "UserCircleIcon",
+      "channels": {
+        "latest": "0.1.18"
+      },
+      "versions": {
+        "0.1.15": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.new-members@0.1.15.zip",
+          "sha256": "4f2b04921200bcc016198196e1c1dc833aca375085ff9b6313318c8ef070a4b5",
+          "size": 6491,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.1.17": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.new-members@0.1.17.zip",
+          "sha256": "d867d65ef90168183f03d3183f9abdc2d52d7e213853df11209d235108d686f8",
+          "size": 9516,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.1.18": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.new-members@0.1.18.zip",
+          "sha256": "a40479eafc48edc01f84cb5e2a0ba68bea88f7305683139c1eb3b9119b7e69c9",
+          "size": 9674,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "bleelblep.no-dividers": {
+      "name": "No Dividers",
+      "description": "Removes the thin lines between rows in settings and other lists.",
+      "author": "bleelblep",
+      "icon": "ListViewIcon",
+      "channels": {
+        "latest": "0.1.15"
+      },
+      "versions": {
+        "0.1.15": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.no-dividers@0.1.15.zip",
+          "sha256": "2e104eec47108c1cf970033509ac8f7c72107f228ad9112b111738dd46614ac3",
+          "size": 4332,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "bleelblep.picture-links": {
+      "name": "Picture Links",
+      "description": "Tap profile pictures, banners and server icons to view them full size, with save and share.",
+      "author": "bleelblep",
+      "icon": "ImageIcon",
+      "channels": {
+        "latest": "0.1.15"
+      },
+      "versions": {
+        "0.1.14": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.picture-links@0.1.14.zip",
+          "sha256": "62c9882f3a0769695174a70a581d4a6323e947ac63c9fdde6c40c218f1280f89",
+          "size": 6972,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.1.15": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.picture-links@0.1.15.zip",
+          "sha256": "c1f06a165fda7f5d40c46637e330080e4f9a989c22089e525930a11f50665518",
+          "size": 7416,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.1.8": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.picture-links@0.1.8.zip",
+          "sha256": "ec31e5183b876e90508cbdd739a7645730acf10907a0b0ed2553908652f15286",
+          "size": 5450,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "bleelblep.plugin-hub": {
+      "name": "Plugin Hub",
+      "description": "A Plugin Hub section in Discord's settings with shortcuts to the plugins you choose.",
+      "author": "bleelblep",
+      "icon": "AppsIcon",
+      "channels": {
+        "latest": "0.7.15"
+      },
+      "versions": {
+        "0.7.15": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.plugin-hub@0.7.15.zip",
+          "sha256": "019e92fc02a5a0927a82221f18103c144e20c5a9daf162c026acef0aa064a116",
+          "size": 12076,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.hidden": {
+              "version": "*",
+              "optional": true
+            }
+          }
+        }
+      }
+    },
+    "bleelblep.pocket-browser": {
+      "name": "Pocket Browser",
+      "description": "A web browser with tabs and history in a new tab of the emoji picker.",
+      "author": "bleelblep",
+      "icon": "GlobeEarthIcon",
+      "channels": {
+        "latest": "0.4.17"
+      },
+      "versions": {
+        "0.4.13": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.pocket-browser@0.4.13.zip",
+          "sha256": "2b22f4626c242042b0beb2265fb9d2a5d66f7a23de37a811dcea50eb77576cbf",
+          "size": 165883,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.4.16": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.pocket-browser@0.4.16.zip",
+          "sha256": "00f8ac9e1f4b2da31b4c58af3219ab244a4bd1ee25738a5c881fd189c8deca96",
+          "size": 166985,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.4.17": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.pocket-browser@0.4.17.zip",
+          "sha256": "a0e442095d6bb29790089e85eb8bd78344e6169a42b905c56e5277a921b4015c",
+          "size": 167226,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "bleelblep.pronouns": {
+      "name": "Pronouns",
+      "description": "People's pronouns as a small tag next to their name in chat, from Discord profiles and PronounDB.",
+      "author": "bleelblep",
+      "icon": "UserCircleIcon",
+      "channels": {
+        "latest": "1.0.9"
+      },
+      "versions": {
+        "0.5.2": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.pronouns@0.5.2.zip",
+          "sha256": "b24addb365ef0bcfc6b4eae8b01eb72366c7fca35ba0dd184b254671fce61a79",
+          "size": 21141,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=350.4"
+            }
+          }
+        },
+        "0.5.3": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.pronouns@0.5.3.zip",
+          "sha256": "dfd631b133724b40e35ad58e84b65cb67e8f741da204a13ad139d41a09ca8783",
+          "size": 21252,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=350.4"
+            }
+          }
+        },
+        "1.0.8": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.pronouns@1.0.8.zip",
+          "sha256": "1397fa8cde40f7aa42a3bf34ef76263182bbe970783e82cbe27c7d3ff74ec00b",
+          "size": 22637,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=350.4"
+            }
+          }
+        },
+        "1.0.9": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.pronouns@1.0.9.zip",
+          "sha256": "ddef8ca162ad9bfb9f2ee1486351908f2d7af56d692e371920e8f75297fad475",
+          "size": 22796,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=350.4"
+            }
+          }
+        }
+      }
+    },
+    "bleelblep.relationship-notifier": {
+      "name": "Relationship Notifier",
+      "description": "Tells you about lost and new friends, lost servers and group DMs, and friends' new names and avatars.",
+      "author": "bleelblep",
+      "icon": "UserMinusIcon",
+      "channels": {
+        "latest": "2.2.0"
+      },
+      "versions": {
+        "2.1.1": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.relationship-notifier@2.1.1.zip",
+          "sha256": "09cdb7d6becb218ed9bfd20d8dea9ae7a881e35aa1973d5780f3c708a0efe55b",
+          "size": 12157,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "2.2.0": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.relationship-notifier@2.2.0.zip",
+          "sha256": "8a4ee56c162f760fb3c21390446cb09a14b37f33aa792259039e1c7d32dca417",
+          "size": 13026,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "bleelblep.review-db": {
+      "name": "ReviewDB",
+      "description": "Read and write reviews on user profiles and servers, from ReviewDB.",
+      "author": "bleelblep",
+      "icon": "StarIcon",
+      "channels": {
+        "latest": "0.1.28"
+      },
+      "versions": {
+        "0.1.22": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.review-db@0.1.22.zip",
+          "sha256": "3ad4c6616579b4b6d784723d457a799fc1559e697ee782ccf2eb1646eae846a0",
+          "size": 16766,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.1.23": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.review-db@0.1.23.zip",
+          "sha256": "bcc94fdd5429ff970658ba70acc83e902caeff97d8a5c0b01f6368308679545e",
+          "size": 16986,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.1.24": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.review-db@0.1.24.zip",
+          "sha256": "66015cb39979093215964e61861be038912f607f462c730616208deb7f1067ea",
+          "size": 17074,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.1.27": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.review-db@0.1.27.zip",
+          "sha256": "da8161abc22447db40b0863069feee4339a4d95a00c6be3e82d74d0993bc1ec3",
+          "size": 17503,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.1.28": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.review-db@0.1.28.zip",
+          "sha256": "deba5eff3cf9dcbcc4c2174c9f46eded706152da880345327fae4e6196fb4136",
+          "size": 18018,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "bleelblep.round-icons": {
+      "name": "Round Corners",
+      "description": "Undoes the redesign's squares: round servers, round buttons, a pill You bar.",
+      "author": "bleelblep",
+      "icon": "AppsIcon",
+      "channels": {
+        "latest": "1.3.23"
+      },
+      "versions": {
+        "1.3.11": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.round-icons@1.3.11.zip",
+          "sha256": "5c76ee02132de0ac17a833853079a52036c29f1a0b578e4e470fbfd842648a98",
+          "size": 10133,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.3.21": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.round-icons@1.3.21.zip",
+          "sha256": "586630256954372025d808ab40da5379f9d220398a5787adaeac78effbedf6e3",
+          "size": 10843,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.3.22": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.round-icons@1.3.22.zip",
+          "sha256": "f134238cde3af31f8d63d05251888baf224a4974d887e655e481615f081b2fa0",
+          "size": 10889,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.3.23": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.round-icons@1.3.23.zip",
+          "sha256": "45c0869fb894024d7285d5a4aacf52d64444a3f41ea10336e0c8e57c33bbe62e",
+          "size": 11258,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.3.7": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.round-icons@1.3.7.zip",
+          "sha256": "9483d3476777450651cda93f01983942ec6695f91e1cf6a9b24292ac7c94167f",
+          "size": 9450,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.3.8": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.round-icons@1.3.8.zip",
+          "sha256": "57bc793f3439b061ed2928881d80bb1902802abd2be1e9c8260ebf3ff09432c6",
+          "size": 9593,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "bleelblep.screenshot-redactor": {
+      "name": "Screenshot Redactor",
+      "description": "Swaps names, avatars and personal details for placeholders so chats are safe to screenshot.",
+      "author": "bleelblep",
+      "icon": "EyeSlashIcon",
+      "channels": {
+        "latest": "0.27.17"
+      },
+      "versions": {
+        "0.27.17": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.screenshot-redactor@0.27.17.zip",
+          "sha256": "d46b0fd2cb6e847603ff15811102e7687903e0661b3e64306703188da7d8a2ee",
+          "size": 18660,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "bleelblep.send-tweaks": {
+      "name": "Send Tweaks",
+      "description": "Cleans links, polishes wording, applies your own find-and-replace rules and gives you a few seconds to undo a send.",
+      "author": "bleelblep, Rosie, WarFade",
+      "icon": "SendMessageIcon",
+      "channels": {
+        "latest": "1.1.10"
+      },
+      "versions": {
+        "1.0.14": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.send-tweaks@1.0.14.zip",
+          "sha256": "d6af75c4c42491264e0e9cc23d37d755dc382bc15d345564d81aab45109fbbfe",
+          "size": 49286,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "bleelblep.ai-core": {
+              "version": ">=1 <3",
+              "optional": true
+            }
+          }
+        },
+        "1.0.15": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.send-tweaks@1.0.15.zip",
+          "sha256": "670000b057e823711b60ea047b98c19efc911d4223cb319a9750916371b9cb9a",
+          "size": 49347,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "bleelblep.ai-core": {
+              "version": ">=1 <3",
+              "optional": true
+            }
+          }
+        },
+        "1.0.16": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.send-tweaks@1.0.16.zip",
+          "sha256": "68c70169b06441166d4420a12e5bca974ace5df606ef66afee2578ec00c189ab",
+          "size": 50691,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "bleelblep.ai-core": {
+              "version": ">=1 <3",
+              "optional": true
+            }
+          }
+        },
+        "1.1.10": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.send-tweaks@1.1.10.zip",
+          "sha256": "662d35fe59acee88c540da5fb58aab20cbe48aab0730bb4d44fa2feeb9a1e217",
+          "size": 64303,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "bleelblep.ai-core": {
+              "version": ">=1 <3",
+              "optional": true
+            }
+          }
+        },
+        "1.1.2": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.send-tweaks@1.1.2.zip",
+          "sha256": "958ea0e619fbdb33d8a822c9495ba3ae19c33e201b3eb89e9b271601bd3b6c8c",
+          "size": 55429,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "bleelblep.ai-core": {
+              "version": ">=1 <3",
+              "optional": true
+            }
+          }
+        },
+        "1.1.6": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.send-tweaks@1.1.6.zip",
+          "sha256": "fd03423409d091797c04eb21a1486babed025e2f53ba85e05a6cc007aaff2384",
+          "size": 61908,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "bleelblep.ai-core": {
+              "version": ">=1 <3",
+              "optional": true
+            }
+          }
+        },
+        "1.1.7": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.send-tweaks@1.1.7.zip",
+          "sha256": "6f80fca0e21152c3184545a90eba494b13507be69e14193abf8a68e90e37308a",
+          "size": 61964,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "bleelblep.ai-core": {
+              "version": ">=1 <3",
+              "optional": true
+            }
+          }
+        },
+        "1.1.8": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.send-tweaks@1.1.8.zip",
+          "sha256": "b533f3f467a64f594206792e806cc216e1a12b1535bb0a27ae521dae30207a91",
+          "size": 62097,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "bleelblep.ai-core": {
+              "version": ">=1 <3",
+              "optional": true
+            }
+          }
+        }
+      }
+    },
+    "bleelblep.sharp-corners": {
+      "name": "Sharp Corners",
+      "description": "Every corner in Discord sharp: square avatars, buttons, bubbles and bars.",
+      "author": "bleelblep",
+      "icon": "AppsIcon",
+      "channels": {
+        "latest": "0.1.20"
+      },
+      "versions": {
+        "0.1.11": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.sharp-corners@0.1.11.zip",
+          "sha256": "d9c47f4f1152dfda68a1d5fe120b55e7de112a55969bb65fea5a3991443dae94",
+          "size": 28419,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.1.16": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.sharp-corners@0.1.16.zip",
+          "sha256": "3b16f636c742c6bccbd0e7d5ff61f3c839ed98f19d84bda045b52383297a4ec0",
+          "size": 32812,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.1.17": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.sharp-corners@0.1.17.zip",
+          "sha256": "5db58f30ebd31528122a97fe1a9799b3ae92c37f983b83885c25c44f3c86a713",
+          "size": 33149,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.1.19": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.sharp-corners@0.1.19.zip",
+          "sha256": "ca2e1d18b0eccc3cdc7ee7e1c7a2406050507c64a29d326de77e5351c186a7e5",
+          "size": 39262,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.1.20": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.sharp-corners@0.1.20.zip",
+          "sha256": "a9d8b7a46002687f5d741f4dda0743cc3ceda18c1df9808f36a555c792991431",
+          "size": 41111,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.1.7": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.sharp-corners@0.1.7.zip",
+          "sha256": "3af1dc2642e2811a830178ebb2f2f3e58857d1ead71d7de2e8602583a70d1c5a",
+          "size": 28094,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.1.9": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.sharp-corners@0.1.9.zip",
+          "sha256": "cdd9c82e44103b5a3941bddcfcd1dd57df6d433aeee718399282bf18db2619d9",
+          "size": 28326,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "bleelblep.show-tag": {
+      "name": "Show Tag",
+      "description": "Shows usernames next to display names in chat, including in replies.",
+      "author": "bleelblep, Cynosphere",
+      "icon": "AtIcon",
+      "channels": {
+        "latest": "1.3.6"
+      },
+      "versions": {
+        "1.3.6": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.show-tag@1.3.6.zip",
+          "sha256": "f64bf09c7a9bdb1b83b05545bcad64fc5cf20ccb0f65ce30b663cdfc4ff3d51c",
+          "size": 20686,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=350.2"
+            }
+          }
+        }
+      }
+    },
+    "bleelblep.speech-bubbles": {
+      "name": "Speech Bubbles",
+      "description": "Chat as speech bubbles, yours on the right and theirs on the left.",
+      "author": "bleelblep",
+      "icon": "ChatIcon",
+      "channels": {
+        "latest": "0.7.29"
+      },
+      "versions": {
+        "0.5.30": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.speech-bubbles@0.5.30.zip",
+          "sha256": "381ff17c0cc565a4c8824204df3a146d82a1d4e1612e176b9c3bf7fa7b3a40c3",
+          "size": 154071,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=352.2"
+            }
+          }
+        },
+        "0.5.31": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.speech-bubbles@0.5.31.zip",
+          "sha256": "eed1125d007c7c92dc69aa3f43516081ab99a4eb4810a465ae6ec7bc9e0f5b9d",
+          "size": 154133,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=352.2"
+            }
+          }
+        },
+        "0.7.16": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.speech-bubbles@0.7.16.zip",
+          "sha256": "4a07bb46b9a8a2b90c9e2342e5fb7e836416581940dd566f1cb358f37c9d02cf",
+          "size": 188059,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=352.2"
+            }
+          }
+        },
+        "0.7.19": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.speech-bubbles@0.7.19.zip",
+          "sha256": "958f44e0c9fd657c0ef84e48e2570b063ec2271664c84b7deead72733e328b67",
+          "size": 191842,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=352.2"
+            }
+          }
+        },
+        "0.7.21": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.speech-bubbles@0.7.21.zip",
+          "sha256": "3343c39752972653cdf61a193df2b1e46c999e1d21c5f705e807e4619acea1b9",
+          "size": 192853,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=352.2"
+            }
+          }
+        },
+        "0.7.22": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.speech-bubbles@0.7.22.zip",
+          "sha256": "d317be8ad85b886a65a8182e1f28876fff59e4128d5f1581408039bb6f8f0c2c",
+          "size": 193227,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=352.2"
+            }
+          }
+        },
+        "0.7.24": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.speech-bubbles@0.7.24.zip",
+          "sha256": "69a09cede4c4fb3f16278ddc218e339e377ed53c4961f9ef75c74e93f0c7ed9b",
+          "size": 194328,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=352.2"
+            }
+          }
+        },
+        "0.7.27": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.speech-bubbles@0.7.27.zip",
+          "sha256": "ee18b673cf95d42a6e048ec29c45be011cb1b85be53f328a1eb15dc7cc11c428",
+          "size": 198449,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=352.2"
+            }
+          }
+        },
+        "0.7.28": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.speech-bubbles@0.7.28.zip",
+          "sha256": "d23cf2c64fffbd9c6e33f1aa8e098db578deedbd809702b890aeec16930ca85a",
+          "size": 198921,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=352.2"
+            }
+          }
+        },
+        "0.7.29": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.speech-bubbles@0.7.29.zip",
+          "sha256": "89ababca58d70e253abc0e3432c3b8687174115a10d3a7dea9897c10a807af84",
+          "size": 199361,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=352.2"
+            }
+          }
+        }
+      }
+    },
+    "bleelblep.staff-tags": {
+      "name": "Staff Tags",
+      "description": "Shows extra tags for staff members — OWNER, ADMIN, STAFF, MOD, VC Mod, Chat Mod, WEBHOOK.",
+      "author": "bleelblep",
+      "contributors": [
+        "Fiery",
+        "シグマ siguma"
+      ],
+      "icon": "ShieldIcon",
+      "channels": {
+        "latest": "1.3.17"
+      },
+      "versions": {
+        "1.3.13": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.staff-tags@1.3.13.zip",
+          "sha256": "16bc621e63609f4718f52af76b5a52df90281af3608a8c0d3cca39f9ffc56805",
+          "size": 12712,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=350.2"
+            }
+          }
+        },
+        "1.3.16": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.staff-tags@1.3.16.zip",
+          "sha256": "ae420399ebca86a0de581181cee5f8c781abfb4f376c27bc66218e5becef953d",
+          "size": 12950,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=350.2"
+            }
+          }
+        },
+        "1.3.17": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.staff-tags@1.3.17.zip",
+          "sha256": "dcb7723cefea5ab2fe034f58f3326070a316e19bcd04e2b8a0f8b6c1d0e03441",
+          "size": 13503,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=350.2"
+            }
+          }
+        }
+      }
+    },
+    "bleelblep.text-animation": {
+      "name": "Text Animation",
+      "description": "Animates letters as you type and delete, with a smooth gliding cursor.",
+      "author": "bleelblep",
+      "icon": "TextIcon",
+      "channels": {
+        "latest": "0.1.14"
+      },
+      "versions": {
+        "0.1.11": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.text-animation@0.1.11.zip",
+          "sha256": "d3fe50c1a4ff9b49cf963c82f460d68df7eda0007718829cc9627f6e16858f54",
+          "size": 35722,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.1.13": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.text-animation@0.1.13.zip",
+          "sha256": "9e38ade7e893c47d47e705d7784d726462f0c2a0304702cd571c0eab192302d5",
+          "size": 36016,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.1.14": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.text-animation@0.1.14.zip",
+          "sha256": "04f7f8f32c656d88d6043fe9efea24bd766487d321edab6e1219bd7f98c2f205",
+          "size": 36257,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.1.8": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.text-animation@0.1.8.zip",
+          "sha256": "3a5d556607322935e3f080bcaeb38f56e22e06102d229f64cfba38d8c3ea1253",
+          "size": 34831,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "bleelblep.timezones": {
+      "name": "Timezones",
+      "description": "Set someone's timezone and see their local time next to their messages.",
+      "author": "bleelblep, aniimalz",
+      "icon": "ClockIcon",
+      "channels": {
+        "latest": "0.3.0"
+      },
+      "versions": {
+        "0.2.2": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.timezones@0.2.2.zip",
+          "sha256": "97b28b91e7ab94c8bbb464ba371f2201326965946779d32d4294caceb32fcc45",
+          "size": 22506,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.2.4": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.timezones@0.2.4.zip",
+          "sha256": "df7bfefe57689eeaf8bf14c7d48d3fdd7296505a1fec7bfc83c39618c5d99798",
+          "size": 23412,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.2.5": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.timezones@0.2.5.zip",
+          "sha256": "02dbadc8096fa8428d431af4e1744380f9f32a49180b2194730c90793aec8579",
+          "size": 23515,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.2.6": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.timezones@0.2.6.zip",
+          "sha256": "e78cd44fb0b28e95420266f3c7861235ad7b76eae3f4e9bd3e28461260a39386",
+          "size": 24064,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.2.9": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.timezones@0.2.9.zip",
+          "sha256": "927e615e852b07050dc3fe141276efb859d046f99c84356802d403cbdc7be92d",
+          "size": 24601,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.3.0": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.timezones@0.3.0.zip",
+          "sha256": "d0e6abfc75c39f42f5883725fed1a97f5e18f3bb39904977f8fba0c60f22a533",
+          "size": 26163,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "bleelblep.ui-tweaks": {
+      "name": "UI Tweaks",
+      "description": "Hide parts of Discord's menus and settings, and choose what double-tap and swipes do.",
+      "author": "bleelblep",
+      "icon": "SlidersIcon",
+      "channels": {
+        "latest": "0.10.0"
+      },
+      "versions": {
+        "0.10.0": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.ui-tweaks@0.10.0.zip",
+          "sha256": "383bf510bc9d7087cc5b10fedacd608cc1476b4d87019c1b590af9049cea4993",
+          "size": 49815,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.8.4": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.ui-tweaks@0.8.4.zip",
+          "sha256": "13bc663f79eb2cc8c91960d6cc7bf631dd26cc79a38dd63af1129356219ae945",
+          "size": 41277,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.8.5": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.ui-tweaks@0.8.5.zip",
+          "sha256": "6de61061823fbf69c88cb2a3d9e04a64eb1f9f94c4ff6c13a6fdfb6d00df281d",
+          "size": 41408,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.9.5": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.ui-tweaks@0.9.5.zip",
+          "sha256": "cbe20ff0504a983ce807a7a42c6ddba708e7e0ed2558d8151f49062dbd10e7a8",
+          "size": 45669,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.9.6": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.ui-tweaks@0.9.6.zip",
+          "sha256": "a947eebca1470628d2f5d5d932eadf72f69adc36e744e748d6ad4af67925305c",
+          "size": 45755,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.9.7": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.ui-tweaks@0.9.7.zip",
+          "sha256": "87414823d927eb6ae507ccd21344cf9dee075b24fc1cb3cc49253482a3857d4b",
+          "size": 45937,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    }
+  }
+}

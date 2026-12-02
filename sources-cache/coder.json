@@ -1,0 +1,803 @@
+{
+  "format": 1,
+  "name": "ValencedPlugins",
+  "description": "plugins for valenced made by coder.gg :)",
+  "plugins": {
+    "com.coder.changedate": {
+      "name": "Message Time Changer",
+      "description": "long press a message > change date (client side)",
+      "author": "coder.gg <1099039269391171765> (https://github.com/il1ll \"GitHub\")",
+      "icon": "ClockIcon",
+      "channels": {
+        "latest": "3.5.5"
+      },
+      "versions": {
+        "3.5.5": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.changedate@3.5.5.zip",
+          "sha256": "70e49aeb4a56a3d2a7c09039de11185d8ce881844e28356d77df46104a07f080",
+          "size": 11144,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "com.coder.chatlock": {
+      "name": "Chat Lock",
+      "description": "Lock and hide chats with your password or fingerprint.",
+      "author": "coder.gg <1099039269391171765> (https://il1ll.github.io \"Website\") (https://github.com/il1ll \"GitHub\")",
+      "icon": "LockIcon",
+      "channels": {
+        "latest": "3.5.5"
+      },
+      "versions": {
+        "3.5.0": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.chatlock@3.5.0.zip",
+          "sha256": "2d0d6a2d33b5faa0bb97c57c30f542ee237c15cdf9ed85e113ea1959d2244cf5",
+          "size": 28933,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "3.5.5": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.chatlock@3.5.5.zip",
+          "sha256": "6feeb878cb70b8df42d5439f82051d32380929e1b28a4a5bc6e7b3d158d8ef4d",
+          "size": 29491,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "com.coder.copy-proxy-link": {
+      "name": "Copy Proxy Link",
+      "description": "Adds a button to the message long-press menu that copies the attachment's proxy URL.",
+      "author": "coder.gg <1099039269391171765> (https://github.com/il1ll \"GitHub\")",
+      "icon": "LinkIcon",
+      "channels": {
+        "latest": "2.0.0"
+      },
+      "versions": {
+        "2.0.0": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.copy-proxy-link@2.0.0.zip",
+          "sha256": "37a2de6595d7a545e7df97f8a8052cf0986deb4a75251deb6f9e7acdec3517da",
+          "size": 1331,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "com.coder.desktopbar": {
+      "name": "Desktop Bar",
+      "description": "Adds mute, deafen and settings buttons to the You Bar like desktop.",
+      "author": "coder.gg <1099039269391171765> (https://il1ll.github.io \"Website\") (https://github.com/il1ll \"GitHub\")",
+      "icon": "SettingsIcon",
+      "channels": {
+        "latest": "1.5.3"
+      },
+      "versions": {
+        "1.5.0": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.desktopbar@1.5.0.zip",
+          "sha256": "8527204abe2c1eba738507fc00df4036407b21255e9e179d66920f31f30a0c7f",
+          "size": 2898,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.5.3": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.desktopbar@1.5.3.zip",
+          "sha256": "9540c8c2835c3b32a0e9adbc59780759d9fbe5738b1f2e1292ccd5b7b03f4cb4",
+          "size": 3049,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "com.coder.doubleedit": {
+      "name": "DoubleEdit",
+      "description": "Double tap your own messages to edit them.",
+      "author": "coder.gg <1099039269391171765> (https://il1ll.github.io \"Website\") (https://github.com/il1ll \"GitHub\")",
+      "icon": "PencilIcon",
+      "channels": {
+        "latest": "1.1.1"
+      },
+      "versions": {
+        "1.1.1": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.doubleedit@1.1.1.zip",
+          "sha256": "c253949dfb193869c0f8732f96be9bdcbd32758115317e653b2e9a4267698b69",
+          "size": 1343,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "com.coder.fakemutedeafen": {
+      "name": "Fake Mute & Deafen",
+      "description": "look muted or deafened to others while you can still talk and hear.",
+      "author": "coder.gg <1099039269391171765> (https://github.com/il1ll \"GitHub\")",
+      "icon": "HeadphonesSlashIcon",
+      "channels": {
+        "latest": "3.3.3"
+      },
+      "versions": {
+        "3.3.3": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.fakemutedeafen@3.3.3.zip",
+          "sha256": "f528e8430b7adca1e7ca3cbdfa6e3079d433446446449db11e61033e3d744db0",
+          "size": 2347,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "com.coder.fakenickname": {
+      "name": "Fake Nickname",
+      "description": "Change anyone's nickname without being firends.",
+      "author": "coder.gg <1099039269391171765> (https://il1ll.github.io \"Website\") (https://github.com/il1ll \"GitHub\")",
+      "icon": "PencilIcon",
+      "channels": {
+        "latest": "1.1.5"
+      },
+      "versions": {
+        "1.1.5": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.fakenickname@1.1.5.zip",
+          "sha256": "665b98dc2ce7090fe023ac3f3cd9e764a61b94ae154bb4574294cb624642852b",
+          "size": 4093,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "com.coder.filepreview": {
+      "name": "File Preview",
+      "description": "A Preview button on .zip and text files.",
+      "author": "coder.gg <1099039269391171765> (https://il1ll.github.io \"Website\") (https://github.com/il1ll \"GitHub\")",
+      "icon": "FolderIcon",
+      "channels": {
+        "latest": "1.3.5"
+      },
+      "versions": {
+        "1.3.0": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.filepreview@1.3.0.zip",
+          "sha256": "397ec42d12358d96dbe7880a6c4f6e6e3221a6c43a48ebd89badaae76d1c78ce",
+          "size": 25205,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.3.3": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.filepreview@1.3.3.zip",
+          "sha256": "13375a58b7f7cb3d59c538fb73362e7f608c51b5e9bc4842c9f0094db2286cd7",
+          "size": 25666,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.3.5": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.filepreview@1.3.5.zip",
+          "sha256": "ffeb0701686d0a9525acd6bdd4de3c4bd08fa973b4413c5c584588d47fe04686",
+          "size": 25967,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "com.coder.hypesquad-switcher": {
+      "name": "HypeSquad Switcher",
+      "description": "Add, change, or remove your HypeSquad badge from the plugin settings.",
+      "author": "coder.gg <1099039269391171765> (https://github.com/il1ll \"GitHub\")",
+      "icon": "AwardIcon",
+      "channels": {
+        "latest": "3.5.0"
+      },
+      "versions": {
+        "3.5.0": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.hypesquad-switcher@3.5.0.zip",
+          "sha256": "384178bd7dc15b366f2a2bfc11831c258eb9a52ee44575dd38d4308deb90444d",
+          "size": 1565,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "com.coder.keyword-tracker": {
+      "name": "Keyword Tracker",
+      "description": "Track keywords and get notified when they are mentioned.",
+      "author": "coder.gg <1099039269391171765> (https://github.com/il1ll \"GitHub\")",
+      "icon": "ChatCheckIcon",
+      "channels": {
+        "latest": "7.5.5"
+      },
+      "versions": {
+        "7.5.3": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.keyword-tracker@7.5.3.zip",
+          "sha256": "e1f7a1b3215fff2dfce717877906594649644790fe0780e94714ee5ed53f3d05",
+          "size": 4666,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "7.5.5": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.keyword-tracker@7.5.5.zip",
+          "sha256": "6a687c6bb487332ac8246c2df8749bfb3602fe66d632cca7a0ddc7fc0f7639a2",
+          "size": 5095,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "com.coder.layoutconverter": {
+      "name": "Layout Converter",
+      "description": "Fixes text typed in the wrong keyboard layout (Arabic and Russian)... Long-press a message > Convert",
+      "author": "coder.gg <1099039269391171765> (https://github.com/il1ll \"GitHub\")",
+      "icon": "LanguageIcon",
+      "channels": {
+        "latest": "2.5.1"
+      },
+      "versions": {
+        "2.5.1": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.layoutconverter@2.5.1.zip",
+          "sha256": "62f97fb4603044b7d6e3179fc1c15743bd0841dd355e65f16713cf4efb3a350c",
+          "size": 3557,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "com.coder.motionblur": {
+      "name": "Motion Blur",
+      "description": "Adds motion blur while scrolling chats, lists and pages.",
+      "author": "coder.gg <1099039269391171765> (https://il1ll.github.io \"Website\") (https://github.com/il1ll \"GitHub\")",
+      "icon": "SparklesIcon",
+      "channels": {
+        "latest": "1.3.7"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.motionblur@1.0.0.zip",
+          "sha256": "95b3ab4999a45d207f25b5dd4863bd71c2c61c3aa935410f924f216e40f4da5a",
+          "size": 16105,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.3.0": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.motionblur@1.3.0.zip",
+          "sha256": "cf39db5bd478784233e82bdf0b7dd3d0507642f50dc9e68344bb7aee0bc9eee0",
+          "size": 18643,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.3.1": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.motionblur@1.3.1.zip",
+          "sha256": "ec7a1728a406e1035b1a6d88fcf7a856a53758ff3f94512415da0bdcf22334e1",
+          "size": 18855,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.3.5": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.motionblur@1.3.5.zip",
+          "sha256": "b67e13b2ea70166ef12e1bb8d25fa9893a7434f9daa1b0e80ac4073ea48a1815",
+          "size": 19437,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.3.7": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.motionblur@1.3.7.zip",
+          "sha256": "f31c12c7276239f35c908d3b042f9ae04d6cbc92387d94f16798db2d568ff281",
+          "size": 20523,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "com.coder.mutebubble": {
+      "name": "Mute Bubble",
+      "description": "Floating mute and deafen buttons over other apps while you're in a call and Discord is in the background",
+      "author": "coder.gg <1099039269391171765> (https://il1ll.github.io \"Website\") (https://github.com/il1ll \"GitHub\")",
+      "icon": "MicrophoneSlashIcon",
+      "channels": {
+        "latest": "3.4.3"
+      },
+      "versions": {
+        "3.3.0": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.mutebubble@3.3.0.zip",
+          "sha256": "5e7e109256754ab68d431c027382a1dfa774c9ecf782994aa18b44518202d54a",
+          "size": 14871,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "3.3.1": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.mutebubble@3.3.1.zip",
+          "sha256": "c217c30626ade7fab6b74d3bf93ea6755038e0a1f63527c76c273a678bbae626",
+          "size": 15460,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "3.3.3": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.mutebubble@3.3.3.zip",
+          "sha256": "67b49d90c9f939e9b6499088524d7c674c0994f4e8a69b2569d40f8073c296d9",
+          "size": 15913,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "3.4.3": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.mutebubble@3.4.3.zip",
+          "sha256": "6813dfe19d3b3482fca51a7dc2ce66cb32c0ba29109085ecbfb6c2cabf7ec23b",
+          "size": 21718,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "com.coder.silent-edit": {
+      "name": "Silent Edit",
+      "description": "Edit messages without showing (edited) on the message.",
+      "author": "coder.gg <1099039269391171765> (https://github.com/il1ll \"GitHub\")",
+      "icon": "PencilIcon",
+      "channels": {
+        "latest": "5.5.0"
+      },
+      "versions": {
+        "5.5.0": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.silent-edit@5.5.0.zip",
+          "sha256": "bf16c6f7b02608728ce3602009825f7efc743e07be50ae2f48284cdac25c5133",
+          "size": 2241,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "com.coder.silent-leave": {
+      "name": "Silent Leave",
+      "description": "Adds a Leave Silently button to the group DM long-press menu.",
+      "author": "coder.gg <1099039269391171765> (https://github.com/il1ll \"GitHub\")",
+      "icon": "DoorExitIcon",
+      "channels": {
+        "latest": "3.3.3"
+      },
+      "versions": {
+        "3.3.3": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.silent-leave@3.3.3.zip",
+          "sha256": "9c1ca1bd0f89bd1dea2ca66162d1d5af4910f943e1d199fa911ce62641c5f6c0",
+          "size": 2128,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "com.coder.snowy": {
+      "name": "Snowy",
+      "description": "Falling snow, rain and more...",
+      "author": "coder.gg <1099039269391171765> (https://il1ll.github.io \"Website\") (https://github.com/il1ll \"GitHub\")",
+      "icon": "SparklesIcon",
+      "channels": {
+        "latest": "1.2.1"
+      },
+      "versions": {
+        "1.2.1": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.snowy@1.2.1.zip",
+          "sha256": "2b83056107a67b396ab0d63e49e8d8268fa4b74ec06dbf9e4832bb11a0885110",
+          "size": 27765,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "com.coder.spotifyactivitytoggle": {
+      "name": "Spotify Activity Toggle",
+      "description": "Adds a You Bar button to show or hide your Spotify activity.",
+      "author": "coder.gg <1099039269391171765> (https://il1ll.github.io \"Website\") (https://github.com/il1ll \"GitHub\")",
+      "icon": "SpotifyNeutralIcon",
+      "channels": {
+        "latest": "1.5.1"
+      },
+      "versions": {
+        "1.5.0": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.spotifyactivitytoggle@1.5.0.zip",
+          "sha256": "010e798bf6954d73b521d9d5a8d2b61ae3b3e6d1919bf471fc9c6a951829457f",
+          "size": 2060,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.5.1": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.spotifyactivitytoggle@1.5.1.zip",
+          "sha256": "5c5f13bad335665bd2d129636fead708d78a6df2f0af659930575e18fe8a6709",
+          "size": 2064,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "com.coder.spotifycontrols": {
+      "name": "Spotify Controls",
+      "description": "Control Spotify from the 'You Bar' with lyrics",
+      "author": "coder.gg <1099039269391171765> (https://il1ll.github.io \"Website\") (https://github.com/il1ll \"GitHub\")",
+      "icon": "MusicIcon",
+      "channels": {
+        "latest": "3.6.0"
+      },
+      "versions": {
+        "3.5.3": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.spotifycontrols@3.5.3.zip",
+          "sha256": "a60bcb29bad1e87b7ed4985d92c8418820a0a03a66b88147597531c6e7338b56",
+          "size": 29451,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "3.5.4": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.spotifycontrols@3.5.4.zip",
+          "sha256": "1a323483f3b9ac6d86fd29374cc0b0b7906fb3dd96269f19b8288e9f1de9142e",
+          "size": 29484,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "3.5.5": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.spotifycontrols@3.5.5.zip",
+          "sha256": "f9b5810af335718798143ef4ab83bf02745dec346670b3f6a136e01c65035d22",
+          "size": 29498,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "3.5.6": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.spotifycontrols@3.5.6.zip",
+          "sha256": "abc27fdf9b9a350d0c0ba513cb36f874c6bb8b56e00b73427e49ad88b2fe8499",
+          "size": 29481,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "3.5.7": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.spotifycontrols@3.5.7.zip",
+          "sha256": "13d8767903fdbe8a48da146514539ca4a1632e26f4d9341628e78c62de659b44",
+          "size": 29702,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "3.5.8": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.spotifycontrols@3.5.8.zip",
+          "sha256": "6bac5dc3e46505298c05407452eef8a9b7490c7d4276ab1f2a03cf95be06cce5",
+          "size": 29652,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "3.6.0": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.spotifycontrols@3.6.0.zip",
+          "sha256": "c09b727249ba9c99b774cb15386a1bc81b43d55d51f31ba54784fd4d9b6f4eb0",
+          "size": 29686,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "com.coder.streambutton": {
+      "name": "stream button",
+      "description": "Adds a Share Screen button to the voice call notification.",
+      "author": "coder.gg <1099039269391171765> (https://il1ll.github.io \"Website\") (https://github.com/il1ll \"GitHub\")",
+      "icon": "ScreenArrowIcon",
+      "channels": {
+        "latest": "1.2.0"
+      },
+      "versions": {
+        "1.2.0": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.streambutton@1.2.0.zip",
+          "sha256": "41bcc10aff8df3c0fb76b7c11356e0d08d054429b8f7bb5a0282ce1cd82aae4c",
+          "size": 13290,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "com.coder.textanimation": {
+      "name": "Text Animation",
+      "description": "Animates letters as you type, delete and send: springs, glow, particles, a liquid cursor and full Arabic support!",
+      "author": "coder.gg <1099039269391171765> (https://il1ll.github.io \"Website\") (https://github.com/il1ll \"GitHub\")",
+      "contributors": [
+        "bleelblep"
+      ],
+      "icon": "TextIcon",
+      "channels": {
+        "latest": "1.1.1"
+      },
+      "versions": {
+        "0.3.1": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.textanimation@0.3.1.zip",
+          "sha256": "f8205c601e04f36a20f8f8dd3d34ab848c96bf3c444333c4d73b6d04b5aace69",
+          "size": 34395,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.5.5": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.textanimation@0.5.5.zip",
+          "sha256": "0d5f5a4f558fa8e971f3d8fb415dac0db125f99ef8b03bc414aed3a92b24854a",
+          "size": 22961,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "0.6.0": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.textanimation@0.6.0.zip",
+          "sha256": "0a062df07a505a8a1849eaba049246aaa6bee4028a2428e5a8d43cc450f414d4",
+          "size": 22961,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.1.1": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.textanimation@1.1.1.zip",
+          "sha256": "e5fcc5f4761f5a9e28a424d1fda766972a48fc67d02b3619ba5d33f40e34993d",
+          "size": 77753,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "com.coder.usernotify": {
+      "name": "UserNotify",
+      "description": "Get notified when a user is typing, messages, or changes status. Tap the notification to open the chat or the user's profile. Requires a mutual server.",
+      "author": "coder.gg <1099039269391171765> (https://github.com/il1ll \"GitHub\")",
+      "contributors": [
+        "cywrx <858031702927736874>"
+      ],
+      "icon": "UserCircleIcon",
+      "channels": {
+        "latest": "5.3.0"
+      },
+      "versions": {
+        "5.3.0": {
+          "url": "https://il1ll.github.io/ValencedPlugins/pool/com.coder.usernotify@5.3.0.zip",
+          "sha256": "337a1fa659f66cc713b0c51e9bda31aaaef1b6a2f4ecdf1737cd50ed63be5296",
+          "size": 4002,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    }
+  }
+}

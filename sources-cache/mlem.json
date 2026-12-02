@@ -1,0 +1,798 @@
+{
+  "format": 1,
+  "name": "mlem plugins",
+  "description": "",
+  "plugins": {
+    "mlemception.chatbuttons": {
+      "name": "Chat Buttons",
+      "description": "Puts the chat bar buttons in one menu.",
+      "author": "mlemception",
+      "channels": {
+        "latest": "1.1.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://67.mlem.my/pool/mlemception.chatbuttons%401.0.0.zip",
+          "sha256": "0709ae1600074a2cfe468fbae395568b7a0747b159f511f57a9f3166742fa81c",
+          "size": 3339,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.0.1": {
+          "url": "https://67.mlem.my/pool/mlemception.chatbuttons%401.0.1.zip",
+          "sha256": "e6abd16199dc233748fab70b1f526dff0242070ab1cf49fdc5b1c8c4532ef68d",
+          "size": 3339,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.0.2": {
+          "url": "https://67.mlem.my/pool/mlemception.chatbuttons%401.0.2.zip",
+          "sha256": "ee116febd7c7845376362fe687760cf57923f365b1a18e2ca13b5b4cae4b171a",
+          "size": 3742,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.0.3": {
+          "url": "https://67.mlem.my/pool/mlemception.chatbuttons%401.0.3.zip",
+          "sha256": "8a4088ae0d12b409d45e21e4346bddb10c126e39303f51549b5ff363df704e78",
+          "size": 6063,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.0.4": {
+          "url": "https://67.mlem.my/pool/mlemception.chatbuttons%401.0.4.zip",
+          "sha256": "6d3a26d075763e5b02baf0930bb9b7b29a2332f0bfc88d797f76bf36cacaf6c1",
+          "size": 6151,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.0.5": {
+          "url": "https://67.mlem.my/pool/mlemception.chatbuttons%401.0.5.zip",
+          "sha256": "8463f0e288cdafc15e7c159838c73eb2e26aa6639e8422e43b79df276e5be938",
+          "size": 6147,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.0.6": {
+          "url": "https://67.mlem.my/pool/mlemception.chatbuttons%401.0.6.zip",
+          "sha256": "56c8105e36c566d210ad096f080eff582360eaeae0c1d8751ebe5034b4c3225d",
+          "size": 6189,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.1.0": {
+          "url": "https://67.mlem.my/pool/mlemception.chatbuttons%401.1.0.zip",
+          "sha256": "175510e57d0ed44945531b70cd641afd4e699b9f368d98261bb5d262defa1b65",
+          "size": 6583,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "mlemception.math": {
+      "name": "Math",
+      "description": "Solves math in your messages when you send them.",
+      "author": "mlemception",
+      "channels": {
+        "latest": "1.1.1"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://67.mlem.my/pool/mlemception.math%401.0.0.zip",
+          "sha256": "c005331073dd7193cb4f0e0825e3d65b24bd22880f1cce55ee60d84e842e9b35",
+          "size": 1185,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.1.0": {
+          "url": "https://67.mlem.my/pool/mlemception.math%401.1.0.zip",
+          "sha256": "98a768958c890bc137efe2d2f8bac1dab86d6714cab63e4f3bf1b80b69418647",
+          "size": 2697,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.1.1": {
+          "url": "https://67.mlem.my/pool/mlemception.math%401.1.1.zip",
+          "sha256": "fd58b883a685eb1d48c9eaeee4886344f7a4afc9288c97ac4ed5513623282ac4",
+          "size": 2735,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "mlemception.mlemsutils": {
+      "name": "mlem's utils",
+      "description": "mlem's utility plugins",
+      "author": "mlemception",
+      "contributors": [
+        "nexpid <853550207039832084>"
+      ],
+      "icon": "StaffBadgeIcon",
+      "channels": {
+        "latest": "1.6.9"
+      },
+      "versions": {
+        "1.6.7": {
+          "url": "https://67.mlem.my/pool/mlemception.mlemsutils%401.6.7.zip",
+          "sha256": "2af0e6083850d1c04331c1869a61a3c25c1aa3de2b4fc899fb5a0409f66e140e",
+          "size": 522000,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.6.8": {
+          "url": "https://67.mlem.my/pool/mlemception.mlemsutils%401.6.8.zip",
+          "sha256": "5d204f18c0adb604f4a089491cf8dd0404b78a7f5c4ca0fb1f8b711deff20797",
+          "size": 523427,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.6.9": {
+          "url": "https://67.mlem.my/pool/mlemception.mlemsutils%401.6.9.zip",
+          "sha256": "bd2ec1955daa28bbd361d5eacccdbac6087e08fbbe7d3f5dd4d4af393c54e0cc",
+          "size": 524298,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "mlemception.vlcplayer": {
+      "name": "VLC Player",
+      "description": "plays discord videos in vlc. after installing, go to plugins and turn it on",
+      "author": "mlemception",
+      "icon": "PlayIcon",
+      "channels": {
+        "latest": "1.2.1"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://67.mlem.my/pool/mlemception.vlcplayer%401.0.0.zip",
+          "sha256": "22ea52dc84ba9fe7f7bd3810784cff02ea9fae1e1a6115f0838bbfe336e1c39e",
+          "size": 105300,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.0.1": {
+          "url": "https://67.mlem.my/pool/mlemception.vlcplayer%401.0.1.zip",
+          "sha256": "4e9f95e6adeae0bf460bb6498569e93127a69d0e42c921b595cfb5e30d05de5e",
+          "size": 112616,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.1.0": {
+          "url": "https://67.mlem.my/pool/mlemception.vlcplayer%401.1.0.zip",
+          "sha256": "c8e6cbbf7196b391f0cf14c389fd0dc1f5e6727d8c811624d8a668090f9f1630",
+          "size": 145778,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.1.1": {
+          "url": "https://67.mlem.my/pool/mlemception.vlcplayer%401.1.1.zip",
+          "sha256": "5ff6a5c318b6cdbc137d9f2c7a6aacf33570965d2edd27544616784efe26e8fc",
+          "size": 150105,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.2.0": {
+          "url": "https://67.mlem.my/pool/mlemception.vlcplayer%401.2.0.zip",
+          "sha256": "bc66fa406377205e72a3ad47e6f88853463a03244eee378d14bb2547ef870970",
+          "size": 126988,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.2.1": {
+          "url": "https://67.mlem.my/pool/mlemception.vlcplayer%401.2.1.zip",
+          "sha256": "4b76f303f31b90e3416b4ce9e52c3d5307592b744b420701934aa3aae1f185d0",
+          "size": 129046,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "mlemception.nocompression": {
+      "name": "No Compression",
+      "description": "Sends images and videos as they are if they fit the upload limit.",
+      "author": "mlemception",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://67.mlem.my/pool/mlemception.nocompression%401.0.0.zip",
+          "sha256": "8910669b23d57ef7fff9bcc757a304a0e1a722906746c0b19118e4452fa41457",
+          "size": 3525959,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "mlemception.playbackspeed": {
+      "name": "Playback Speed",
+      "description": "Adds a speed button to videos, with a default speed in settings.",
+      "author": "mlemception",
+      "icon": "SpeedometerIcon",
+      "channels": {
+        "latest": "1.0.1"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://67.mlem.my/pool/mlemception.playbackspeed%401.0.0.zip",
+          "sha256": "98cbe8ac11a9b24edcca146e021cee1947f8d4d70fa0dde85bbab91f9cc86027",
+          "size": 2386,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.0.1": {
+          "url": "https://67.mlem.my/pool/mlemception.playbackspeed%401.0.1.zip",
+          "sha256": "3310839c8e8cb6efb45cf4ff2c1827c36cbcb4e52f4b493c3d275c3732bb4a04",
+          "size": 9715,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "mlemception.messagelatency": {
+      "name": "Message Latency",
+      "description": "Shows how late a message arrived if it took a while to send.",
+      "author": "mlemception",
+      "channels": {
+        "latest": "1.2.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://67.mlem.my/pool/mlemception.messagelatency%401.0.0.zip",
+          "sha256": "1fe96aba6b518169994f1e4a9226aec48e548be7a968a3889fe6bae9d48f5e8b",
+          "size": 2055,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.1.0": {
+          "url": "https://67.mlem.my/pool/mlemception.messagelatency%401.1.0.zip",
+          "sha256": "cfb6bccbaafd44f2ca9563df8ed917a06d13c8e85ab596c2617271aca07716f8",
+          "size": 3064,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.2.0": {
+          "url": "https://67.mlem.my/pool/mlemception.messagelatency%401.2.0.zip",
+          "sha256": "c5ff181e7c1c9402fe1df6f263ae65e6d27115b39ad2da70a169099f8f9a1f73",
+          "size": 3177,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "mlemception.mlembar": {
+      "name": "mlembar",
+      "description": "Put any image behind your YouBar, or hide your nameplate.",
+      "author": "mlemception",
+      "channels": {
+        "latest": "1.1.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://67.mlem.my/pool/mlemception.mlembar%401.0.0.zip",
+          "sha256": "8764a618d8b69f32eec532b6dbaea46841e42a058cd448136a57ec0a29272631",
+          "size": 2344,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.1.0": {
+          "url": "https://67.mlem.my/pool/mlemception.mlembar%401.1.0.zip",
+          "sha256": "9547e133c134f9918d9fa4791f02f513176c320c350378b725c24b9d23a72fe7",
+          "size": 3181,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "mlemception.hidewelcome": {
+      "name": "Hide Welcome Messages",
+      "description": "Hides server join messages and the wave sticker replies to them.",
+      "author": "mlemception",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://67.mlem.my/pool/mlemception.hidewelcome%401.0.0.zip",
+          "sha256": "ef9d95f1b1709d5a1fdc632a06bbfd863a6720b15b78e377e55d0cf693af1e6d",
+          "size": 1714,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "mlemception.betterfolders": {
+      "name": "Better Folders",
+      "description": "Opens server folders in their own sidebar next to your server list.",
+      "author": "mlemception",
+      "channels": {
+        "latest": "1.0.4"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://67.mlem.my/pool/mlemception.betterfolders%401.0.0.zip",
+          "sha256": "ac0af7782d67b89599b27df0b4dc47c6473f968ed10e9c66cf3db0db6872bb4d",
+          "size": 9337,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.0.1": {
+          "url": "https://67.mlem.my/pool/mlemception.betterfolders%401.0.1.zip",
+          "sha256": "da178588a377a78a1694b098a62e4cb509c7c69dc0a78c934ac6b261e652c476",
+          "size": 9332,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.0.2": {
+          "url": "https://67.mlem.my/pool/mlemception.betterfolders%401.0.2.zip",
+          "sha256": "d102a9d8b9200b5f56dc7b91a20ef7a591cbe0d2b96c96374366eae05ad8e1e0",
+          "size": 9405,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.0.3": {
+          "url": "https://67.mlem.my/pool/mlemception.betterfolders%401.0.3.zip",
+          "sha256": "33901cff7d61303de8179816831393266d7aea583e298de1bdbb5970ef64b577",
+          "size": 9506,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.0.4": {
+          "url": "https://67.mlem.my/pool/mlemception.betterfolders%401.0.4.zip",
+          "sha256": "f7f68a1a6aeaf93d6e68b0fab64fb174898cd4c7e538a9d362b7da718472207e",
+          "size": 9846,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "mlemception.catboxupload": {
+      "name": "Catbox Upload",
+      "description": "Sends attachments over your upload limit through Catbox.",
+      "author": "mlemception",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://67.mlem.my/pool/mlemception.catboxupload%401.0.0.zip",
+          "sha256": "b0e9113cf185a984b1d2c9d789517d25672699f9761f2c917e183a38f7354dd2",
+          "size": 5731,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "mlemception.styletranslate": {
+      "name": "Style Translate",
+      "description": "Rewrite your messages as a pirate, Shakespeare, uwu and a lot more.",
+      "author": "mlemception",
+      "icon": "PencilSparkleIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://67.mlem.my/pool/mlemception.styletranslate%401.0.0.zip",
+          "sha256": "ec85cb9d269db6efd72e995f9e5fc977a870231375ca96caa03823382c5acb6a",
+          "size": 22816,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "mlemception.gamesessionspoofer": {
+      "name": "Game Session Spoofer",
+      "description": "Show up as playing any game Discord knows, for as long as you want, and line up more after it.",
+      "author": "mlemception",
+      "icon": "GameControllerIcon",
+      "channels": {
+        "latest": "1.2.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://67.mlem.my/pool/mlemception.gamesessionspoofer%401.0.0.zip",
+          "sha256": "34ec9d8f2c2f438390dc4ec99509823af7b95a94aef84d80fa929bb8404a566a",
+          "size": 11055,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.1.0": {
+          "url": "https://67.mlem.my/pool/mlemception.gamesessionspoofer%401.1.0.zip",
+          "sha256": "83caa3cc3f333990f2ccdde29f8d2399acf0d0de9f161d12228fc6ca8266fdcf",
+          "size": 11802,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.2.0": {
+          "url": "https://67.mlem.my/pool/mlemception.gamesessionspoofer%401.2.0.zip",
+          "sha256": "e962a53d8a46b55dc9ba70da3dd1eb176c831a8d04188d01dde42e8260abb566",
+          "size": 14009,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "mlemception.chatheads": {
+      "name": "Chat Heads",
+      "description": "Messenger style chat heads with quick reply for new messages while Discord is in the background.",
+      "author": "mlemception",
+      "icon": "ChatIcon",
+      "channels": {
+        "latest": "1.2.1"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://67.mlem.my/pool/mlemception.chatheads%401.0.0.zip",
+          "sha256": "96b26c0d10aa43fdbc3f3c2903128b767be67dbddb259a02677268ee82947ca3",
+          "size": 31342,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.1.0": {
+          "url": "https://67.mlem.my/pool/mlemception.chatheads%401.1.0.zip",
+          "sha256": "5c089466e6804b9447ffe22e2dd3917e8055658a242ac98d2bf5498946f39f32",
+          "size": 65006,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.2.0": {
+          "url": "https://67.mlem.my/pool/mlemception.chatheads%401.2.0.zip",
+          "sha256": "b66b7212942d7ed40c1d59e47a41797f60a465ef73d865712d2cd7910565fb2f",
+          "size": 68064,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.2.1": {
+          "url": "https://67.mlem.my/pool/mlemception.chatheads%401.2.1.zip",
+          "sha256": "ba813d8b12b6f12a36822db8db27349f2b41d73ff593d72af6c6bec72b1b22d8",
+          "size": 68904,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "mlemception.reposts": {
+      "name": "Reposts",
+      "description": "Repost messages to a tab on your profile.",
+      "author": "mlemception",
+      "channels": {
+        "latest": "1.0.1"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://67.mlem.my/pool/mlemception.reposts%401.0.0.zip",
+          "sha256": "ea54db6af9643ccc2f774746a7c606d687c81499434ba81d26715dac3ab86282",
+          "size": 23910,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.0.1": {
+          "url": "https://67.mlem.my/pool/mlemception.reposts%401.0.1.zip",
+          "sha256": "d387792703e7b95095925544252d1d1f32e159372d079ca83203d496fa8c9edc",
+          "size": 24256,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "mlemception.counters": {
+      "name": "Counters",
+      "description": "Shows how many servers you're in and how many friends are online at the top of the server list.",
+      "author": "mlemception",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://67.mlem.my/pool/mlemception.counters%401.0.0.zip",
+          "sha256": "16ba50cd83c8ba9eb8d9dd3d7963cf9b44af72ab1463d8777e20f2c12a17de48",
+          "size": 3123,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "mlemception.soundboardmic": {
+      "name": "Soundboard Mic",
+      "description": "Play any soundboard sound in voice without Nitro. Sounds you couldn't send go through your mic.",
+      "author": "mlemception",
+      "icon": "SoundboardIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://67.mlem.my/pool/mlemception.soundboardmic%401.0.0.zip",
+          "sha256": "0787d63b7cf325dfb78d6d7b99c7915cb3f4887f347ad392c3245fe1a7edafdd",
+          "size": 16105,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    }
+  }
+}

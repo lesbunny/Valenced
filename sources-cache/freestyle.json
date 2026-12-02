@@ -1,0 +1,467 @@
+{
+  "format": 1,
+  "name": "Freestyle",
+  "description": "Yumistra's Valenced plugins",
+  "plugins": {
+    "yumistra.better-animations": {
+      "name": "Better Animations",
+      "description": "Animations everywhere, or none at all.",
+      "author": "Yumistra",
+      "icon": "MagicWandIcon",
+      "channels": {
+        "latest": "1.0.30"
+      },
+      "versions": {
+        "1.0.30": {
+          "url": "https://yumistra.github.io/Freestyle-Valenced/pool/yumistra.better-animations@1.0.30.zip",
+          "sha256": "95ffa1cf39cd41eafa5986a038378640c09f4cee0f720a0e9d1960e0e432787b",
+          "size": 117449,
+          "dependencies": {
+            "valenced.api": {},
+            "discord": {}
+          }
+        }
+      }
+    },
+    "yumistra.better-channel-list": {
+      "name": "Better Channel List",
+      "description": "Shows the most recent message under each channel.",
+      "author": "Yumistra",
+      "icon": "ChatIcon",
+      "channels": {
+        "latest": "1.0.6"
+      },
+      "versions": {
+        "1.0.6": {
+          "url": "https://yumistra.github.io/Freestyle-Valenced/pool/yumistra.better-channel-list@1.0.6.zip",
+          "sha256": "a78993f17f898dda0ea17eec520c6a4a5d3556160664213f8cc51dd3482b85c2",
+          "size": 43905,
+          "dependencies": {
+            "valenced.api": {},
+            "discord": {}
+          }
+        }
+      }
+    },
+    "yumistra.better-font-scale": {
+      "name": "Better Font Scale",
+      "description": "Set your own font size for messages, names, profiles, channels and more.",
+      "author": "Yumistra",
+      "icon": "TextIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://yumistra.github.io/Freestyle-Valenced/pool/yumistra.better-font-scale@1.0.0.zip",
+          "sha256": "515322415e54cdd301e896518b68a72f2dd2e22ca028aa885a89ac14fe3f59a3",
+          "size": 17222,
+          "dependencies": {
+            "valenced.api": {},
+            "discord": {}
+          }
+        }
+      }
+    },
+    "yumistra.clean-emoji": {
+      "name": "Clean Emoji",
+      "description": "Hides emojis and stickers you can't use from the pickers.",
+      "author": "Yumistra",
+      "icon": "ReactionIcon",
+      "channels": {
+        "latest": "1.0.1"
+      },
+      "versions": {
+        "1.0.1": {
+          "url": "https://yumistra.github.io/Freestyle-Valenced/pool/yumistra.clean-emoji@1.0.1.zip",
+          "sha256": "7b14c0ee49a8e5ecdf68754fd38c9ad32e08e00eb0988868095bc192c083e7ed",
+          "size": 3340,
+          "dependencies": {
+            "valenced.api": {},
+            "discord": {}
+          }
+        }
+      }
+    },
+    "yumistra.commands": {
+      "name": "Commands",
+      "description": "/plugins, /eval and /debug, with a detailed option.",
+      "author": "Yumistra",
+      "icon": "SlashBoxIcon",
+      "channels": {
+        "latest": "1.0.3"
+      },
+      "versions": {
+        "1.0.3": {
+          "url": "https://yumistra.github.io/Freestyle-Valenced/pool/yumistra.commands@1.0.3.zip",
+          "sha256": "1678d589a89b92703910ff33835815e01cd7d916d37d0615a5c96e2f86c746ab",
+          "size": 8098,
+          "dependencies": {
+            "valenced.api": {},
+            "discord": {}
+          }
+        }
+      }
+    },
+    "yumistra.custom-welcome": {
+      "name": "Custom Welcome",
+      "description": "Your own message or sticker for Wave buttons.",
+      "author": "Yumistra",
+      "icon": "HandRequestSpeakIcon",
+      "channels": {
+        "latest": "1.0.3"
+      },
+      "versions": {
+        "1.0.3": {
+          "url": "https://yumistra.github.io/Freestyle-Valenced/pool/yumistra.custom-welcome@1.0.3.zip",
+          "sha256": "8667b67fadb4392bfa84c24af5906c0e128dc4e99aed1142fb3a86443aaabf52",
+          "size": 16019,
+          "dependencies": {
+            "valenced.api": {},
+            "discord": {}
+          }
+        }
+      }
+    },
+    "yumistra.everything-logger": {
+      "name": "Everything Logger",
+      "description": "Keeps deleted and edited messages, removed reactions, deleted channels and profile changes.",
+      "author": "Yumistra",
+      "icon": "ChatXIcon",
+      "channels": {
+        "latest": "1.5.9"
+      },
+      "versions": {
+        "1.5.9": {
+          "url": "https://yumistra.github.io/Freestyle-Valenced/pool/yumistra.everything-logger@1.5.9.zip",
+          "sha256": "bdb6cabb6451e4b1cb33a2a129aa8b51043db4530f90dcea90071fad901288a6",
+          "size": 93776,
+          "dependencies": {
+            "valenced.api": {},
+            "discord": {}
+          }
+        }
+      }
+    },
+    "yumistra.intelligent-compression": {
+      "name": "Intelligent Compression",
+      "description": "Original quality uploads, compressed only when needed.",
+      "author": "Yumistra",
+      "icon": "ImageIcon",
+      "channels": {
+        "latest": "1.2.9"
+      },
+      "versions": {
+        "1.2.9": {
+          "url": "https://yumistra.github.io/Freestyle-Valenced/pool/yumistra.intelligent-compression@1.2.9.zip",
+          "sha256": "ee6ae3d23a1109f60199b07a7be3971b6f32a2c2cfb5c18aa034d42fa6551704",
+          "size": 48610,
+          "dependencies": {
+            "valenced.api": {},
+            "discord": {}
+          }
+        }
+      }
+    },
+    "yumistra.message-actions": {
+      "name": "Message Actions",
+      "description": "Quick actions for your own messages.",
+      "author": "Yumistra",
+      "icon": "PencilIcon",
+      "channels": {
+        "latest": "1.0.7"
+      },
+      "versions": {
+        "1.0.7": {
+          "url": "https://yumistra.github.io/Freestyle-Valenced/pool/yumistra.message-actions@1.0.7.zip",
+          "sha256": "668b6801c6829c07ab977c97bdeffff31a631d68e7443e453a045f1db7c95f4c",
+          "size": 46154,
+          "dependencies": {
+            "valenced.api": {},
+            "discord": {}
+          }
+        }
+      }
+    },
+    "yumistra.mini-chat": {
+      "name": "Mini Chat",
+      "description": "Open channels in floating or split windows inside Discord, and watch several at once.",
+      "author": "Yumistra",
+      "icon": "ChatIcon",
+      "channels": {
+        "latest": "1.0.1"
+      },
+      "versions": {
+        "1.0.1": {
+          "url": "https://yumistra.github.io/Freestyle-Valenced/pool/yumistra.mini-chat@1.0.1.zip",
+          "sha256": "9ba14eeb7762e60ea4a8877c947acefb7b6d5fc0d3053dff3f1fd0548abe33a5",
+          "size": 17216,
+          "dependencies": {
+            "valenced.api": {},
+            "discord": {}
+          }
+        }
+      }
+    },
+    "yumistra.multi-rpc": {
+      "name": "Multi RPC",
+      "description": "Show several custom activities at once.",
+      "author": "Yumistra",
+      "icon": "GameControllerIcon",
+      "channels": {
+        "latest": "1.0.4"
+      },
+      "versions": {
+        "1.0.4": {
+          "url": "https://yumistra.github.io/Freestyle-Valenced/pool/yumistra.multi-rpc@1.0.4.zip",
+          "sha256": "5ccb0653a1f0c0d52a8a353f6b683256fdfc76f76edc03741893058ae4be4fd0",
+          "size": 12649,
+          "dependencies": {
+            "valenced.api": {},
+            "discord": {}
+          }
+        }
+      }
+    },
+    "yumistra.overlay-background": {
+      "name": "Overlay Background",
+      "description": "See-through overlay screens.",
+      "author": "Yumistra",
+      "icon": "ImageIcon",
+      "channels": {
+        "latest": "1.0.3"
+      },
+      "versions": {
+        "1.0.3": {
+          "url": "https://yumistra.github.io/Freestyle-Valenced/pool/yumistra.overlay-background@1.0.3.zip",
+          "sha256": "a7060176734874597db69616393d14507fcac59aaffae3b6800ad1b058a1a00e",
+          "size": 6100,
+          "dependencies": {
+            "valenced.api": {},
+            "discord": {}
+          }
+        }
+      }
+    },
+    "yumistra.reaction-words": {
+      "name": "Reaction+",
+      "description": "Spell words with letter reactions, and long press the add reaction button to react with every emoji on a message.",
+      "author": "Yumistra",
+      "icon": "ReactionIcon",
+      "channels": {
+        "latest": "1.0.2"
+      },
+      "versions": {
+        "1.0.2": {
+          "url": "https://yumistra.github.io/Freestyle-Valenced/pool/yumistra.reaction-words@1.0.2.zip",
+          "sha256": "c629f7cf7b953ff16a86b22c2f10f6f09043cf57db973c6cca5a6508fa16d9f7",
+          "size": 47740,
+          "dependencies": {
+            "valenced.api": {},
+            "discord": {}
+          }
+        }
+      }
+    },
+    "yumistra.server-count": {
+      "name": "Server Count",
+      "description": "/servers tells you how many servers you're in.",
+      "author": "Yumistra",
+      "icon": "ServerIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://yumistra.github.io/Freestyle-Valenced/pool/yumistra.server-count@1.0.0.zip",
+          "sha256": "152da12ce8d4f4cb6cfc70ded1977c008fb5b35b78ee64532265e5de192d2268",
+          "size": 3619,
+          "dependencies": {
+            "valenced.api": {},
+            "discord": {}
+          }
+        }
+      }
+    },
+    "yumistra.shizuku-permissions": {
+      "name": "Shizuku Permissions",
+      "description": "Grant Discord any permission Shizuku can give, through a small helper app.",
+      "author": "Yumistra",
+      "icon": "LockIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://yumistra.github.io/Freestyle-Valenced/pool/yumistra.shizuku-permissions@1.0.0.zip",
+          "sha256": "63686f659c2cbc284cc89e42256b7768a7cb712e5f3184dfe2451fe30b2f6d0b",
+          "size": 1351,
+          "dependencies": {
+            "valenced.api": {},
+            "discord": {}
+          }
+        }
+      }
+    },
+    "yumistra.show-hidden-channels": {
+      "name": "Show Hidden Channels",
+      "description": "Shows channels you can't view in the channel list. Port of ShowHiddenChannelsLite by CyberKird.",
+      "author": "Yumistra",
+      "icon": "EyeIcon",
+      "channels": {
+        "latest": "1.0.1"
+      },
+      "versions": {
+        "1.0.1": {
+          "url": "https://yumistra.github.io/Freestyle-Valenced/pool/yumistra.show-hidden-channels@1.0.1.zip",
+          "sha256": "40d24fab99fedce4971ca511a646847ad20370370e1c93f0ae07ace6563d71d5",
+          "size": 11221,
+          "dependencies": {
+            "valenced.api": {},
+            "discord": {}
+          }
+        }
+      }
+    },
+    "yumistra.silent-leave": {
+      "name": "Silent Leave",
+      "description": "Leave group DMs silently.",
+      "author": "Yumistra",
+      "icon": "DoorExitIcon",
+      "channels": {
+        "latest": "1.0.2"
+      },
+      "versions": {
+        "1.0.2": {
+          "url": "https://yumistra.github.io/Freestyle-Valenced/pool/yumistra.silent-leave@1.0.2.zip",
+          "sha256": "edc82fbec097304ccff7773d6863bd01da1c420b9fbcd472c77512a98443641e",
+          "size": 3746,
+          "dependencies": {
+            "valenced.api": {},
+            "discord": {}
+          }
+        }
+      }
+    },
+    "yumistra.silent-mentions": {
+      "name": "Silent Mentions",
+      "description": "Mention people without notifying them.",
+      "author": "Yumistra",
+      "icon": "AtIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://yumistra.github.io/Freestyle-Valenced/pool/yumistra.silent-mentions@1.0.0.zip",
+          "sha256": "5ece7b01b7e1067452007030a1687b4dee10b04be8bbe252b310168b68c515e5",
+          "size": 4375,
+          "dependencies": {
+            "valenced.api": {},
+            "discord": {}
+          }
+        }
+      }
+    },
+    "yumistra.silent-messages": {
+      "name": "Silent Messages",
+      "description": "Send messages without notifying people.",
+      "author": "Yumistra",
+      "icon": "BellSlashIcon",
+      "channels": {
+        "latest": "1.0.1"
+      },
+      "versions": {
+        "1.0.1": {
+          "url": "https://yumistra.github.io/Freestyle-Valenced/pool/yumistra.silent-messages@1.0.1.zip",
+          "sha256": "a58aa2cc720cd5cb17834f869c0c996d49591592d3f7d44084bd2df4c50d3137",
+          "size": 4160,
+          "dependencies": {
+            "valenced.api": {},
+            "discord": {}
+          }
+        }
+      }
+    },
+    "yumistra.sticker-with-text": {
+      "name": "Sticker With Text",
+      "description": "Send stickers together with text and files.",
+      "author": "Yumistra",
+      "icon": "StickerIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://yumistra.github.io/Freestyle-Valenced/pool/yumistra.sticker-with-text@1.0.0.zip",
+          "sha256": "015d8f266948763ceea21b071a222411fca8241e86bc3bf7d2002e2091de2b29",
+          "size": 20255,
+          "dependencies": {
+            "valenced.api": {},
+            "discord": {}
+          }
+        }
+      }
+    },
+    "yumistra.voice-changer": {
+      "name": "Voice Changer",
+      "description": "Change how your mic sounds in voice channels.",
+      "author": "Yumistra",
+      "icon": "MicrophoneIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://yumistra.github.io/Freestyle-Valenced/pool/yumistra.voice-changer@1.0.0.zip",
+          "sha256": "09c5fd82c3d5576f48f30bbcbf2f6f17dc8cc96a00fd5c780fdaaaced516f1a0",
+          "size": 17935,
+          "dependencies": {
+            "valenced.api": {},
+            "discord": {}
+          }
+        }
+      }
+    },
+    "yumistra.voice-overlay": {
+      "name": "Voice Overlay",
+      "description": "Shows who is in your voice channel, and who is talking, over other apps like the PC overlay.",
+      "author": "Yumistra",
+      "icon": "VoiceNormalIcon",
+      "channels": {
+        "latest": "1.0.7"
+      },
+      "versions": {
+        "1.0.7": {
+          "url": "https://yumistra.github.io/Freestyle-Valenced/pool/yumistra.voice-overlay@1.0.7.zip",
+          "sha256": "17db7658f294db55e114fe5bd630e7c446b86e71b3c66f2e919cdd6c7d37badc",
+          "size": 49531,
+          "dependencies": {
+            "valenced.api": {},
+            "discord": {}
+          }
+        }
+      }
+    },
+    "yumistra.voice-tools": {
+      "name": "Voice Tools",
+      "description": "Mute, unmute, deafen, undeafen, move or disconnect everyone in a voice channel at once, from the channel's long-press menu, when you have the permissions.",
+      "author": "Yumistra",
+      "icon": "VoiceNormalIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://yumistra.github.io/Freestyle-Valenced/pool/yumistra.voice-tools@1.0.0.zip",
+          "sha256": "804d4e78bc7211ebe01c543d233bdfac89a9db1d79dca3978c9aea20d6dde462",
+          "size": 6162,
+          "dependencies": {
+            "valenced.api": {},
+            "discord": {}
+          }
+        }
+      }
+    }
+  }
+}

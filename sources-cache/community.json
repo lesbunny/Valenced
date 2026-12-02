@@ -1,0 +1,1365 @@
+{
+  "format": 1,
+  "name": "Valenced Community Plugins",
+  "description": "Plugins maintained by the Valenced community.",
+  "plugins": {
+    "bleelblep.hide-call-buttons": {
+      "name": "Hide Call Buttons",
+      "description": "Hide call and video buttons on profiles, at the top of DMs, in the friends list and in voice channels.",
+      "author": "bleelblep <119043674385547264>",
+      "contributors": [
+        "John <780819226839220265> (https://github.com/janisslsm \"GitHub\")"
+      ],
+      "icon": "PhoneCallIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/bleelblep.hide-call-buttons@1.0.0.zip",
+          "sha256": "9c132a6e66e665fb1ab2a892f9c9d22769fd7afb9c9002ed2e5971ba12f055f1",
+          "size": 2190,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=350.2"
+            }
+          }
+        }
+      }
+    },
+    "bleelblep.show-tag": {
+      "name": "Show Tag",
+      "description": "Show usernames next to display names in chat, including in replies.",
+      "author": "bleelblep <119043674385547264>",
+      "contributors": [
+        "Cynosphere <150745989836308480> (https://github.com/Cynosphere \"GitHub\")"
+      ],
+      "icon": "AtIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/bleelblep.show-tag@1.0.0.zip",
+          "sha256": "1721388c15c56ba4169c1a527377e37be0f5f6188ced083fc153f5fe6c55b3bb",
+          "size": 1434,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=350.2"
+            }
+          }
+        }
+      }
+    },
+    "contrabag.file-size-on-picker": {
+      "name": "File Size on Picker",
+      "description": "Show file sizes in the media picker.",
+      "author": "contrabags <780075200950566933> (https://github.com/contrabag \"GitHub\")",
+      "contributors": [
+        "Palm <629368283354628116> (https://github.com/sponsors/PalmDevs \"Donations\") (https://palmdevs.me \"Website\") (https://github.com/PalmDevs \"GitHub\")"
+      ],
+      "icon": "FileIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/contrabag.file-size-on-picker@1.0.0.zip",
+          "sha256": "98b588e76d6effc5830166fcc69da648012ec8a9eec851500dc72384255866c3",
+          "size": 1860,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "dev.benjii.gtci": {
+      "name": "GIF to Chat Input",
+      "description": "Prevents GIFs from auto-sending from the picker and holds them in the chatbox.",
+      "author": "j <1356632712861192242>",
+      "contributors": [
+        "Benjii <463702169443368970>"
+      ],
+      "icon": "GifIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/dev.benjii.gtci@1.0.0.zip",
+          "sha256": "f4f0ff3b0f96975b20d1392ba67710ad868fd3867991c10a6550da27f0b5d6b8",
+          "size": 853,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "dev.cocobo1.command-lib": {
+      "name": "Coco's Command Lib",
+      "description": "Provides a library to make making commands easier",
+      "author": "cocobo1 <767650984175992833> (https://cocobo1.dev \"Website\") (https://github.com/c0c0b01 \"GitHub\") (https://github.com/sponsors/c0c0b01 \"Donate\")",
+      "contributors": [
+        "kmmiio99o <879393496627306587> (https://github.com/kmmiio99o \"GitHub\")"
+      ],
+      "icon": "AppsIcon",
+      "channels": {
+        "latest": "2.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/dev.cocobo1.command-lib@1.0.0.zip",
+          "sha256": "d28ac1b2cfa03b628624075e0a7ca02b97699c8384188d1c956856eecdd852c0",
+          "size": 2875,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "2.0.0": {
+          "url": "https://community.valenced.app/pool/dev.cocobo1.command-lib@2.0.0.zip",
+          "sha256": "90bcadc76fa4e38257d688868875fd3ab3054c2857069735b2455c62c29a23f8",
+          "size": 2900,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "dev.cocobo1.easy-experiments": {
+      "name": "Easy Experiments",
+      "description": "Easily use hidden discord features such as the account-switcher!",
+      "author": "cocobo1 <767650984175992833> (https://cocobo1.dev \"Website\") (https://github.com/c0c0b01 \"GitHub\") (https://github.com/sponsors/c0c0b01 \"Donate\")",
+      "icon": "BeakerIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/dev.cocobo1.easy-experiments@1.0.0.zip",
+          "sha256": "3021d9be8611a14264a67ff67395811219c4852dee696292bab154add387c90e",
+          "size": 1557,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "dev.cocobo1.petpet": {
+      "name": "PetPet",
+      "description": "pet anyone with /petpet",
+      "author": "cocobo1 <767650984175992833> (https://cocobo1.dev \"Website\") (https://github.com/c0c0b01 \"GitHub\") (https://github.com/sponsors/c0c0b01 \"Donate\")",
+      "contributors": [
+        "Wolfie <347096063569559553>"
+      ],
+      "icon": "EmojiSmilingFaceWithHeartsIcon",
+      "channels": {
+        "latest": "1.0.2"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/dev.cocobo1.petpet@1.0.0.zip",
+          "sha256": "ce9742b2560b00542dcdcb43030341b8df1279b20e9612af6c4fcea23ae69793",
+          "size": 1911,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "dev.cocobo1.command-lib": {
+              "version": ">=1 <2"
+            }
+          }
+        },
+        "1.0.1": {
+          "url": "https://community.valenced.app/pool/dev.cocobo1.petpet@1.0.1.zip",
+          "sha256": "ef013cebc8fee363b4cd7be793757c593919db05d4eb80b36547fcf0a2838296",
+          "size": 1908,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "dev.cocobo1.command-lib": {
+              "version": ">=2 <3"
+            }
+          }
+        },
+        "1.0.2": {
+          "url": "https://community.valenced.app/pool/dev.cocobo1.petpet@1.0.2.zip",
+          "sha256": "03b425ee6ee8174a5d41c584442cd7459cc123ff613136f1e385fa33779c8db7",
+          "size": 2085,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "dev.cocobo1.command-lib": {
+              "version": ">=2 <3"
+            }
+          }
+        }
+      }
+    },
+    "dev.loki-vtx.selectablebios": {
+      "name": "Selectable Bios",
+      "description": "Makes profile 'About Me' text selectable, allowing you to copy and share it.",
+      "author": "Loki-vtx <918437723755384832> (https://github.com/Loki-vtx \"GitHub\")",
+      "icon": "PencilIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/dev.loki-vtx.selectablebios@1.0.0.zip",
+          "sha256": "0d16a2bc7050733f78d82f8d1b493fc16e931e9cdee5a0709725e85377d2b413",
+          "size": 896,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "dev.nexza.read-all-notifications": {
+      "name": "Read All Notifications",
+      "description": "Mark unread server channels as read with a button under your DMs in the server list.",
+      "author": "NexzaDev (https://github.com/NexzaDev \"GitHub\")",
+      "contributors": [
+        "kemo (https://github.com/kem0x \"GitHub\")"
+      ],
+      "icon": "ChatCheckIcon",
+      "channels": {
+        "latest": "1.0.1"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/dev.nexza.read-all-notifications@1.0.0.zip",
+          "sha256": "4b2361a9d46ffe354a6eab8a25e1e7e6854712076064bd09c66611ce3fda17f7",
+          "size": 1834,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.0.1": {
+          "url": "https://community.valenced.app/pool/dev.nexza.read-all-notifications@1.0.1.zip",
+          "sha256": "3744388a0e7d43ca5dccd2e3271684daca0799003337202ca3376c354c5dfcea",
+          "size": 2622,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "dev.tralwdwd.action-sheet-patcher": {
+      "name": "tralwdwd's action sheet patcher library",
+      "description": "Provides a library to easily patch action sheets.",
+      "author": "tralwdwdd <1278723517436788897> (https://github.com/tralwdwd \"GitHub\")",
+      "icon": "FileIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/dev.tralwdwd.action-sheet-patcher@1.0.0.zip",
+          "sha256": "77fa3a215c730e2b16465c0a5cf3f6682bd8071f4d45d3ee2039b6cce4bcc136",
+          "size": 1229,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "dev.tralwdwdd.jump-to-top": {
+      "name": "Jump To Top",
+      "description": "Adds a button to jump to the first message in a chat.",
+      "author": "tralwdwdd <1278723517436788897> (https://github.com/tralwdwd \"GitHub\")",
+      "icon": "ArrowSmallUpIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/dev.tralwdwdd.jump-to-top@1.0.0.zip",
+          "sha256": "829f5308a842fe09cf7f8690995551a5475fc61b93dff1563de1465032346941",
+          "size": 1684,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "dev.tralwdwd.action-sheet-patcher": {
+              "version": ">=1.0.0"
+            }
+          }
+        }
+      }
+    },
+    "dev.tralwdwdd.search-action-sheet": {
+      "name": "Search Action Sheet",
+      "description": "Makes search results open the action sheet on long press.",
+      "author": "tralwdwdd <1278723517436788897> (https://github.com/tralwdwd \"GitHub\")",
+      "icon": "icon-search",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/dev.tralwdwdd.search-action-sheet@1.0.0.zip",
+          "sha256": "9ed91434e5dd9152a319bc760b29d22306587a9e463ebf0bacc997f4b4e6dc99",
+          "size": 1048,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "dev.tralwdwd.action-sheet-patcher": {
+              "version": ">=1.0.0"
+            }
+          }
+        }
+      }
+    },
+    "hakuxyz.clear-urls": {
+      "name": "Clear URLs",
+      "description": "Strips tracking parameters from URLs you view, send, or edit.",
+      "author": "hakuxyz (https://github.com/hakuxyz \"GitHub\")",
+      "contributors": [
+        "nexpid <853550207039832084> (https://github.com/nexpid \"GitHub\")"
+      ],
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/hakuxyz.clear-urls@1.0.0.zip",
+          "sha256": "248a3c4799a7675093064a511472819d8404905d8fb18d0d11cddd4fa84d18b7",
+          "size": 1595,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "k1ngop.anonymous-file-names": {
+      "name": "Anonymous File Names",
+      "description": "Randomizes file names before you upload them.",
+      "author": "k1ng_op <641266820187160576>",
+      "contributors": [
+        "siguma",
+        "Palm <629368283354628116> (https://github.com/sponsors/PalmDevs \"Donations\") (https://palmdevs.me \"Website\") (https://github.com/PalmDevs \"GitHub\")"
+      ],
+      "icon": "UnknownGameIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/k1ngop.anonymous-file-names@1.0.0.zip",
+          "sha256": "460d8d3f81552299a46f8da13b28d0be358f15d9942bc58135aa5bd4ad4b5584",
+          "size": 1773,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "k1ngop.dashless": {
+      "name": "Dashless",
+      "description": "Changes dashes in text channel names to spaces.",
+      "author": "k1ng_op <641266820187160576>",
+      "icon": "ChannelListIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/k1ngop.dashless@1.0.0.zip",
+          "sha256": "6e42fae547e82975cbdce124d7f7be7a73bb8d5a2a9a5f6463d45c07dc8e8d88",
+          "size": 1132,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "k1ngop.disable-call-idle": {
+      "name": "Disable Call Idle",
+      "description": "Stop getting kicked from empty voice calls after 3 minutes.",
+      "author": "k1ng_op <641266820187160576>",
+      "icon": "PhoneCallIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/k1ngop.disable-call-idle@1.0.0.zip",
+          "sha256": "268f8cd5558a5e05f713aa742a82301389cf43e95c7b73f61859c8dae66187d8",
+          "size": 729,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "k1ngop.no-idle": {
+      "name": "No Idle",
+      "description": "Prevent status from idling when Discord is in the background.",
+      "author": "k1ng_op <641266820187160576>",
+      "contributors": [
+        "amsryq"
+      ],
+      "icon": "StatusIdle",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/k1ngop.no-idle@1.0.0.zip",
+          "sha256": "db4e8f243c2dd9e1ca2f1676473364103b0b01edba5472d5b4eb3a43303be6c8",
+          "size": 639,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "k1ngop.valid-user": {
+      "name": "ValidUser",
+      "description": "Resolves @unknown-user mentions to a normal clickable mention.",
+      "author": "k1ng_op <641266820187160576> (https://github.com/k1ng0p \"GitHub\")",
+      "icon": "AtIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/k1ngop.valid-user@1.0.0.zip",
+          "sha256": "1a0effc927caf111bc08aa8f1063de7be632de5d8c61951d5029bebea3e349c3",
+          "size": 1687,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "mxtiy.audiofix": {
+      "name": "Bluetooth Audio Fix",
+      "description": "Prevents Discord from switching to hands-free mode during calls.",
+      "author": "NoReplyUI5 <1053918356375351386> (https://github.com/NoReplyUI5 \"GitHub\")",
+      "icon": "voice_bar_bluetooth",
+      "channels": {
+        "latest": "1.0.0.1"
+      },
+      "versions": {
+        "1.0.0.1": {
+          "url": "https://community.valenced.app/pool/mxtiy.audiofix@1.0.0.1.zip",
+          "sha256": "a9b45367a85b34349acf6066d8f493eb2ce1f05e074d40d89591a83eccaa367d",
+          "size": 1022,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/mxtiy.audiofix@1.0.0.zip",
+          "sha256": "931694b31afa17d308209945fb3aad744a01a317a98298f16fab00f9b2295e08",
+          "size": 796,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "palmdevs.better-chat-buttons": {
+      "name": "Better Chat Buttons",
+      "description": "Hiding all annoying chat buttons, or making them never collapse, all configurable.",
+      "author": "Palm <629368283354628116> (https://github.com/sponsors/PalmDevs \"Donations\") (https://palmdevs.me \"Website\") (https://github.com/PalmDevs \"GitHub\")",
+      "icon": "ChatCheckIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/palmdevs.better-chat-buttons@1.0.0.zip",
+          "sha256": "5ac5663ad0f93f30206957b7a014003ea6520d87cd3790d67f4dc343a9b0c55e",
+          "size": 1969,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=350.2"
+            }
+          }
+        }
+      }
+    },
+    "palmdevs.better-typing-indicators": {
+      "name": "Better Typing Indicators",
+      "description": "Typing indicator in channels, with user avatars, tap to open profile, and more.",
+      "author": "Palm <629368283354628116> (https://github.com/sponsors/PalmDevs \"Donations\") (https://palmdevs.me \"Website\") (https://github.com/PalmDevs \"GitHub\")",
+      "icon": "SuperReactionIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/palmdevs.better-typing-indicators@1.0.0.zip",
+          "sha256": "06cb8f7a6858e162320e3f11b1dfe4442a574daedc0d6c7130f0667f557b0b7e",
+          "size": 14869,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=352.2"
+            }
+          }
+        }
+      }
+    },
+    "palmdevs.block-youtube-ads": {
+      "name": "Block YouTube Ads",
+      "description": "Blocks ads in YouTube videos played inside the app, using AdGuard's script.",
+      "author": "Palm <629368283354628116> (https://palmdevs.me \"Website\") (https://github.com/PalmDevs \"GitHub\")",
+      "icon": "YoutubeNeutralIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/palmdevs.block-youtube-ads@1.0.0.zip",
+          "sha256": "2715d1d50860ca14fbdd2d2cfef6c09e6911f80fc0a24d41d069138aa9eb9cdc",
+          "size": 11690,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "palmdevs.fake-nitro": {
+      "name": "Fake Nitro",
+      "description": "Use some Nitro features without Nitro.",
+      "author": "Palm <629368283354628116> (https://palmdevs.me \"Website\") (https://github.com/PalmDevs \"GitHub\")",
+      "contributors": [
+        "contrabags <780075200950566933> (https://github.com/contrabag \"GitHub\")",
+        "nexpid <853550207039832084> (https://github.com/nexpid \"GitHub\")",
+        "aeongdesu (https://github.com/aeongdesu \"GitHub\")",
+        "Dziurwa <1001086404203389018>"
+      ],
+      "icon": "NitroWheelIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/palmdevs.fake-nitro@1.0.0.zip",
+          "sha256": "e2e9a21f1f674b8ccd0888a2b14a3f471115d835d51b784dadc69f87dd2a134d",
+          "size": 5662,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "palmdevs.google-sans-flex": {
+      "name": "Google Sans Flex",
+      "description": "Replaces Discord's gg sans with Google Sans Flex.",
+      "author": "Palm <629368283354628116> (https://github.com/sponsors/PalmDevs \"Donations\") (https://palmdevs.me \"Website\") (https://github.com/PalmDevs \"GitHub\")",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/palmdevs.google-sans-flex@1.0.0.zip",
+          "sha256": "46296844fb91f93523b422b36b500840f0c3df9a3502bc837ce37ce132793f57",
+          "size": 2424236,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "palmdevs.hide-blocked-messages": {
+      "name": "Hide Blocked Messages",
+      "description": "Hides messages from blocked or ignored users, and optionally removes replies to them.",
+      "author": "Palm <629368283354628116> (https://github.com/sponsors/PalmDevs \"Donations\") (https://palmdevs.me \"Website\") (https://github.com/PalmDevs \"GitHub\")",
+      "icon": "DenyIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/palmdevs.hide-blocked-messages@1.0.0.zip",
+          "sha256": "89d47806cae93ad66283314afe54048abf02dee606c53f44fb10ea4b1b9bfbed",
+          "size": 1422,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "palmdevs.join-as-lurker": {
+      "name": "Join as Lurker",
+      "description": "Joins discoverable servers in lurker mode (server preview) instead of as a member.",
+      "author": "Palm <629368283354628116> (https://github.com/sponsors/PalmDevs \"Donations\") (https://palmdevs.me \"Website\") (https://github.com/PalmDevs \"GitHub\")",
+      "icon": "EyeIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/palmdevs.join-as-lurker@1.0.0.zip",
+          "sha256": "feeb1fa4bce6c7ce989cec22851ebac66c0077d3804265b54e4c5faf69b7a2e4",
+          "size": 1236,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "palmdevs.link-alert-copy": {
+      "name": "Link Alert Copy",
+      "description": "Shows a Copy Link button in the \"Leaving Discord\" alert.",
+      "author": "Palm <629368283354628116> (https://github.com/sponsors/PalmDevs \"Donations\") (https://palmdevs.me \"Website\") (https://github.com/PalmDevs \"GitHub\")",
+      "icon": "LinkIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/palmdevs.link-alert-copy@1.0.0.zip",
+          "sha256": "5e1469cc0e262aa82f29153935d539140cb8f9ae78b7204cf12dcde384e49468",
+          "size": 934,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "palmdevs.mention-avatars": {
+      "name": "Mention Avatars",
+      "description": "Avatars in user mentions, role icons in role mentions, and group icons in group DM links.",
+      "author": "Palm <629368283354628116> (https://github.com/sponsors/PalmDevs \"Donations\") (https://palmdevs.me \"Website\") (https://github.com/PalmDevs \"GitHub\")",
+      "icon": "AtIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/palmdevs.mention-avatars@1.0.0.zip",
+          "sha256": "e42f44b6e5fe7daf5c8c45f6283f29158a3fc073e6174e237d94fe42bfb4c128",
+          "size": 13739,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=352.2"
+            }
+          }
+        }
+      }
+    },
+    "palmdevs.message-link-preview": {
+      "name": "Message Link Preview",
+      "description": "Preview and interact with messages that you've got linked to.",
+      "author": "Palm <629368283354628116> (https://github.com/sponsors/PalmDevs \"Donations\") (https://palmdevs.me \"Website\") (https://github.com/PalmDevs \"GitHub\")",
+      "icon": "ChatIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/palmdevs.message-link-preview@1.0.0.zip",
+          "sha256": "b31cf18cece202deeefb14059b01448de22f4168dc074a91c034ce626a092318",
+          "size": 33402,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=352.2"
+            }
+          }
+        }
+      }
+    },
+    "palmdevs.message-logger": {
+      "name": "Message Logger",
+      "description": "Keep deleted messages, attachments, and edit history.",
+      "author": "Palm <629368283354628116> (https://github.com/sponsors/PalmDevs \"Donations\") (https://palmdevs.me \"Website\") (https://github.com/PalmDevs \"GitHub\")",
+      "icon": "ChatXIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/palmdevs.message-logger@1.0.0.zip",
+          "sha256": "51c9690fc08cc77e207fbd840967bcb55258e1ccb3e06ed8c7f33283a07c38ea",
+          "size": 22349,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=352.2"
+            }
+          }
+        }
+      }
+    },
+    "palmdevs.reactions-sheet-fix": {
+      "name": "Reactions Sheet Fix",
+      "description": "Fixes the reactions sheet loading forever when users reacted after it was first opened.",
+      "author": "Palm <629368283354628116> (https://github.com/sponsors/PalmDevs \"Donations\") (https://palmdevs.me \"Website\") (https://github.com/PalmDevs \"GitHub\")",
+      "icon": "WrenchIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/palmdevs.reactions-sheet-fix@1.0.0.zip",
+          "sha256": "e3ec7ff0140caf4cdf5b466bc6041b921463b2d0aada6acd45268acefc251db0",
+          "size": 1791,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "palmdevs.shiki-codeblocks": {
+      "name": "Shiki Codeblocks",
+      "description": "Highlighted and selectable code blocks in chat with Shiki and custom themes.",
+      "author": "Palm <629368283354628116> (https://github.com/sponsors/PalmDevs \"Donations\") (https://palmdevs.me \"Website\") (https://github.com/PalmDevs \"GitHub\")",
+      "icon": "PollsIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/palmdevs.shiki-codeblocks@1.0.0.zip",
+          "sha256": "0ef68a62eaa343e4226a648fd58615068c5b957c54b67fc47d4b4a521129b1d3",
+          "size": 749481,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=352.2"
+            }
+          }
+        }
+      }
+    },
+    "palmdevs.show-timeout-duration": {
+      "name": "Show Timeout Duration",
+      "description": "Show remaining timeout duration above usernames in chat.",
+      "author": "Palm <629368283354628116> (https://github.com/sponsors/PalmDevs \"Donations\") (https://palmdevs.me \"Website\") (https://github.com/PalmDevs \"GitHub\")",
+      "icon": "ClockWarningIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/palmdevs.show-timeout-duration@1.0.0.zip",
+          "sha256": "071e8abe561874fea3ed683e4e5a7bf3e4fac2bc5fa032e99c218d6bb0e03e6f",
+          "size": 21017,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=352.2"
+            }
+          }
+        }
+      }
+    },
+    "palmdevs.silent-typing": {
+      "name": "Silent Typing",
+      "description": "Disables the typing indicator when you type.",
+      "author": "Palm <629368283354628116> (https://github.com/sponsors/PalmDevs \"Donations\") (https://palmdevs.me \"Website\") (https://github.com/PalmDevs \"GitHub\")",
+      "icon": "KeyboardIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/palmdevs.silent-typing@1.0.0.zip",
+          "sha256": "591da6ca0e0adf83eda41cb2437c21960025ff5f33360b113a41308ab2bdb901",
+          "size": 1995,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "palmdevs.tenor-gif-search": {
+      "name": "Tenor GIF Search",
+      "description": "Brings back Tenor GIF search to Discord.",
+      "author": "Palm <629368283354628116> (https://github.com/sponsors/PalmDevs \"Donations\") (https://palmdevs.me \"Website\") (https://github.com/PalmDevs \"GitHub\")",
+      "contributors": [
+        "Livie <755950362342457384>"
+      ],
+      "icon": "GifIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/palmdevs.tenor-gif-search@1.0.0.zip",
+          "sha256": "4df2f877ec1f6c88c010353ed1da81cf5cd68ef5c7ee48c14be877c96503b715",
+          "size": 2322,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "palmdevs.who-reacted": {
+      "name": "Who Reacted",
+      "description": "Shows the avatars of up to 5 people who reacted on each reaction in chat.",
+      "author": "Palm <629368283354628116> (https://github.com/sponsors/PalmDevs \"Donations\") (https://palmdevs.me \"Website\") (https://github.com/PalmDevs \"GitHub\")",
+      "icon": "ReactionIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/palmdevs.who-reacted@1.0.0.zip",
+          "sha256": "85ae8d292b969e93bd4c517b26d2b657889e933fbee18ff24ffbacfaf64e12da",
+          "size": 28127,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=352.2"
+            }
+          }
+        }
+      }
+    },
+    "purpleeyez.youbar-plus": {
+      "name": "YouBar+",
+      "description": "Add settings, DM and favorites buttons to the You Bar.",
+      "author": "Purple_Ξye™ <646535537334812682> (https://github.com/Purple-EyeZ \"GitHub\")",
+      "icon": "UserCircleIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/purpleeyez.youbar-plus@1.0.0.zip",
+          "sha256": "f0da2bca9b15fd023ce188d971605d637ab8aba09d8daa3866da9034a95467a3",
+          "size": 1675,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "theunrealzaka.favorite-anything": {
+      "name": "Favorite Anything",
+      "description": "Favorite any image or video, not just GIFs, and keep saved favorites loading.",
+      "author": "TheUnrealZaka <1268335382118924406> (https://www.theunrealzaka.me \"Website\")",
+      "contributors": [
+        "nin0dev",
+        "davri"
+      ],
+      "icon": "StarIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/theunrealzaka.favorite-anything@1.0.0.zip",
+          "sha256": "dcc3dfa22dc17b14d5bc7506d04c04f89c54b642decc62ed01c135c4a1054691",
+          "size": 3031,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "thororen.character-counter": {
+      "name": "Character Counter",
+      "description": "Adds a character counter to the chat input.",
+      "author": "thororen <848339671629299742> (https://www.thororen.com \"Website\") (https://github.com/thororen1234 \"GitHub\")",
+      "contributors": [
+        "creations <209830981060788225> (https://creations.works \"Website\") (https://github.com/creationsss \"GitHub\")"
+      ],
+      "icon": "LettersIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/thororen.character-counter@1.0.0.zip",
+          "sha256": "80310e5af62b29042e07152f39cf70b459657f130c9cecdc37c377b53de92dad",
+          "size": 1536,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "thororen.no-embed-copy": {
+      "name": "No Embed Copy",
+      "description": "Makes pressing on an embed no longer copy its content.",
+      "author": "thororen <848339671629299742> (https://www.thororen.com \"Website\") (https://github.com/thororen1234 \"GitHub\")",
+      "contributors": [
+        "redstonekasi <265064055490871297> (https://github.com/redstonekasi \"GitHub\")"
+      ],
+      "icon": "CopyIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/thororen.no-embed-copy@1.0.0.zip",
+          "sha256": "727ccfcc91c9113ee9460ae6a9abbc9145a875d29406c3ba042af9dc83db5192",
+          "size": 802,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "thororen.nsfw-blur": {
+      "name": "NSFW Blur",
+      "description": "Blur images and disable embed media in NSFW channels.",
+      "author": "thororen <848339671629299742> (https://www.thororen.com \"Website\") (https://github.com/thororen1234 \"GitHub\")",
+      "contributors": [
+        "sylv256 <209015289990348800>",
+        "siguma <737597276339437578>"
+      ],
+      "icon": "ImageIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/thororen.nsfw-blur@1.0.0.zip",
+          "sha256": "151e24b96908a7d2590190030a356dfba5904ef39423765213b0996b597cb34b",
+          "size": 927,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "thororen.tenor-gif-fix": {
+      "name": "Tenor GIF Fix",
+      "description": "Download and share Tenor links as GIFs instead of MP4s.",
+      "author": "thororen <848339671629299742> (https://www.thororen.com \"Website\") (https://github.com/thororen1234 \"GitHub\")",
+      "contributors": [
+        "nexpid <853550207039832084> (https://github.com/nexpid \"GitHub\")"
+      ],
+      "icon": "GifIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/thororen.tenor-gif-fix@1.0.0.zip",
+          "sha256": "b9425a8f2dda7bad3b219d8359a8b6a3883f474b4e08ff2c99e8e2b430784215",
+          "size": 983,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "valenced.api.themes": {
+      "name": "Themes API",
+      "description": "Lets theme plugins provide color themes, font packs, icon packs, and emoji packs.",
+      "author": "Valenced",
+      "contributors": [
+        "Palm <629368283354628116> (https://github.com/sponsors/PalmDevs \"Donations\") (https://palmdevs.me \"Website\") (https://github.com/PalmDevs \"GitHub\")",
+        "Ushie <399862294143696897> (https://github.com/Ushie \"GitHub\")",
+        "cocobo1 <767650984175992833> (https://github.com/C0C0B01 \"GitHub\")"
+      ],
+      "icon": "PaintPaletteIcon",
+      "channels": {
+        "latest": "1.0.1"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/valenced.api.themes@1.0.0.zip",
+          "sha256": "3dab391b584a5b168305c78855afaf997054514e1039d20c4c6e70af09131a32",
+          "size": 64959,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=352.2"
+            }
+          }
+        },
+        "1.0.1": {
+          "url": "https://community.valenced.app/pool/valenced.api.themes@1.0.1.zip",
+          "sha256": "9fe44a0f16635b5eb835c9355ca9a5255addd7e028ea3a963a98a55e469be3ab",
+          "size": 65380,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=352.2"
+            }
+          }
+        }
+      }
+    },
+    "valenced.developer-kit": {
+      "name": "Developer Kit",
+      "description": "Tools assisting Valenced developers.",
+      "author": "Valenced",
+      "contributors": [
+        "Palm <629368283354628116> (https://palmdevs.me \"Website\") (https://github.com/PalmDevs \"GitHub\")"
+      ],
+      "icon": "WrenchIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/valenced.developer-kit@1.0.0.zip",
+          "sha256": "5c40e23a74eabff138ac48228e9652ad6146d739de6ff8cfef793a4f00e10ca8",
+          "size": 21989,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=350.4"
+            },
+            "valenced.settings": {
+              "version": "*",
+              "optional": true
+            },
+            "valenced.api.hidden": {
+              "version": "*",
+              "optional": true
+            }
+          }
+        }
+      }
+    },
+    "valenced.settings.themes": {
+      "name": "Themes",
+      "description": "Color themes, font packs, icon packs, and emoji packs.",
+      "author": "Valenced",
+      "contributors": [
+        "Palm <629368283354628116> (https://github.com/sponsors/PalmDevs \"Donations\") (https://palmdevs.me \"Website\") (https://github.com/PalmDevs \"GitHub\")"
+      ],
+      "icon": "PaintPaletteIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/valenced.settings.themes@1.0.0.zip",
+          "sha256": "94e6ca79bc875f3715698d42c12bc7668c87291d25dbffb06a7770a14caae2b4",
+          "size": 9398,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.settings": {},
+            "valenced.api.themes": {
+              "version": ">=1 <2"
+            },
+            "valenced.settings.plugins": {}
+          }
+        }
+      }
+    },
+    "valenced.themes.legacy": {
+      "name": "Legacy Themes",
+      "description": "Import and use legacy themes and font packs by URL.",
+      "author": "Valenced",
+      "icon": "PaintPaletteIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/valenced.themes.legacy@1.0.0.zip",
+          "sha256": "9563acb8ce7a8b2594dc1c364c7aae9fd0abe0a36f23c9408cbca3ec9250dbee",
+          "size": 2796,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {
+              "version": ">=1 <2"
+            },
+            "valenced.settings.themes": {}
+          }
+        }
+      }
+    },
+    "wolfie.add-attachments": {
+      "name": "Add Attachments",
+      "description": "Add new attachments when editing messages.",
+      "author": "Wolfie <347096063569559553> (https://wolfies.org/ \"Website\") (https://github.com/Wolfkid200444 \"GitHub\")",
+      "icon": "PencilSparkleIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/wolfie.add-attachments@1.0.0.zip",
+          "sha256": "aa60a429c78c57fb1135cdd42c141c34577f60e9a32e2d8ddbf73ba21db29d77",
+          "size": 2384,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "wolfie.global-badges": {
+      "name": "Global Badges",
+      "description": "Show profile badges from other Discord clients and BadgeVault.",
+      "author": "Wolfie <347096063569559553> (https://wolfies.org/ \"Website\") (https://github.com/Wolfkid200444 \"GitHub\")",
+      "contributors": [
+        "Palm <629368283354628116> (https://github.com/sponsors/PalmDevs \"Donations\") (https://palmdevs.me \"Website\") (https://github.com/PalmDevs \"GitHub\")"
+      ],
+      "icon": "AwardIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/wolfie.global-badges@1.0.0.zip",
+          "sha256": "d1e0a13cf06b5cdcd9521d2539e0428120f3582195c64e79a36e5aea1e49d0dc",
+          "size": 4351,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=351.1"
+            }
+          }
+        }
+      }
+    },
+    "wolfie.sound-controls": {
+      "name": "Sound Controls",
+      "description": "Mute individual call effects, ringtones, and in-app notification sounds.",
+      "author": "Wolfie <347096063569559553> (https://wolfies.org/ \"Website\") (https://github.com/Wolfkid200444 \"GitHub\")",
+      "icon": "SoundboardSlashIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/wolfie.sound-controls@1.0.0.zip",
+          "sha256": "7dc34241d4fff089c5e46811d8d024463d8bfa5b79d08d7bd6f24bd45bf879e5",
+          "size": 2449,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,372 @@
+{
+  "format": 1,
+  "name": "Axonyum's Plugins",
+  "description": "Valenced plugins created by Axonyum.",
+  "plugins": {
+    "axonyum.better-volume": {
+      "name": "Better Volume",
+      "description": "Set a user's call volume with +/- buttons or by typing a number, and go above the stock 200% limit.",
+      "author": "axonyum <921011505263149097> (https://github.com/ApollyxnHashed \"GitHub\")",
+      "contributors": [
+        "Zerthox"
+      ],
+      "icon": "VoiceNormalIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://apollyxnhashed.github.io/Valenced-Plugins/pool/axonyum.better-volume@1.0.0.zip",
+          "sha256": "16f5f56bd0900655bfe484ea87ae2ff485488cb7f86d8e87f3e605e6dda84d14",
+          "size": 3236,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "axonyum.chat-emoji-compatibility": {
+      "name": "Chat Emoji Compatibility",
+      "description": "Lets the keyboard emoji button work in Discord fields that block it, such as the channel name editor.",
+      "author": "axonyum <921011505263149097> (https://github.com/ApollyxnHashed \"GitHub\")",
+      "icon": "EmojiSlightlySmilingFaceIcon",
+      "channels": {
+        "latest": "1.0.2"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://apollyxnhashed.github.io/Valenced-Plugins/pool/axonyum.chat-emoji-compatibility@1.0.0.zip",
+          "sha256": "02f2d912c5fa6feb99a4a2b7cde8e39a80c7b93b772d95860b84326a13e79a99",
+          "size": 3918,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.0.1": {
+          "url": "https://apollyxnhashed.github.io/Valenced-Plugins/pool/axonyum.chat-emoji-compatibility@1.0.1.zip",
+          "sha256": "f8b4972cacf1c0e7c3ff27b61b7e801f6024ce14a2c3c4008e7fc0b9720b0cf6",
+          "size": 3930,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.0.2": {
+          "url": "https://apollyxnhashed.github.io/Valenced-Plugins/pool/axonyum.chat-emoji-compatibility@1.0.2.zip",
+          "sha256": "48d7ca5f846e18c6bc7323b058d3b83ea81abcb00de8a2b95ddbd502d4cdd9aa",
+          "size": 3776,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "axonyum.folder-opacity": {
+      "name": "Folder Opacity",
+      "description": "Lets you choose how opaque server folders are, up to the exact HEX color you picked, with matching folder icon colors.",
+      "author": "axonyum <921011505263149097> (https://github.com/ApollyxnHashed \"GitHub\")",
+      "icon": "FolderIcon",
+      "channels": {
+        "latest": "1.0.2"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://apollyxnhashed.github.io/Valenced-Plugins/pool/axonyum.folder-opacity@1.0.0.zip",
+          "sha256": "a5238b20d502d4592570035155646b675c6a317a9da68b3e9b8e4903a6e66ab9",
+          "size": 3633,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.0.1": {
+          "url": "https://apollyxnhashed.github.io/Valenced-Plugins/pool/axonyum.folder-opacity@1.0.1.zip",
+          "sha256": "9becb119834c511b16e1974d189aaff6c2881b5a52f605d7f04c42a1bcdb2198",
+          "size": 4998,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.0.2": {
+          "url": "https://apollyxnhashed.github.io/Valenced-Plugins/pool/axonyum.folder-opacity@1.0.2.zip",
+          "sha256": "2ecc6b354ee224dc1096e95c77eff84e3f2e6cdda56823a26fb35869f602ffce",
+          "size": 6764,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "axonyum.freeze-member-list": {
+      "name": "Freeze Member List",
+      "description": "Freezes the member list of the open server: keeps who is online or offline, and where each member sits, exactly as it was when you froze it.",
+      "author": "axonyum <921011505263149097> (https://github.com/ApollyxnHashed \"GitHub\")",
+      "icon": "PauseIcon",
+      "channels": {
+        "latest": "1.0.2"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://apollyxnhashed.github.io/Valenced-Plugins/pool/axonyum.freeze-member-list@1.0.0.zip",
+          "sha256": "bfe147798afc6631a51984d5a5987280ba8309b20dcedad92a470140c2e76a42",
+          "size": 32866,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.0.1": {
+          "url": "https://apollyxnhashed.github.io/Valenced-Plugins/pool/axonyum.freeze-member-list@1.0.1.zip",
+          "sha256": "d958ebeffaa37db306562eb7808d414971177025ae686d5dd872eb67a339f841",
+          "size": 32674,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.0.2": {
+          "url": "https://apollyxnhashed.github.io/Valenced-Plugins/pool/axonyum.freeze-member-list@1.0.2.zip",
+          "sha256": "7e576bbce54cd0f7db8173c9a694c69318f789ade6a9842d8c2a38560933ecbe",
+          "size": 5105,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "axonyum.infinite-gifs": {
+      "name": "Infinite GIFs",
+      "description": "Keeps loading new GIFs as you scroll the native GIF picker. Works with Discord's built-in provider and GIF Providers.",
+      "author": "axonyum <921011505263149097> (https://github.com/ApollyxnHashed \"GitHub\")",
+      "icon": "GifIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://apollyxnhashed.github.io/Valenced-Plugins/pool/axonyum.infinite-gifs@1.0.0.zip",
+          "sha256": "ce41b238a1b7fb1a6f84e3153b5f3a95138f01cb47a35968b220ebd93f5eaa41",
+          "size": 7035,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "axonyum.member-list-scroller": {
+      "name": "Member List Scroller",
+      "description": "Adds a draggable scroll handle to the member list, so you can jump through very long lists with your thumb.",
+      "author": "axonyum <921011505263149097> (https://github.com/ApollyxnHashed \"GitHub\")",
+      "icon": "ArrowsUpDownIcon",
+      "channels": {
+        "latest": "1.0.4"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://apollyxnhashed.github.io/Valenced-Plugins/pool/axonyum.member-list-scroller@1.0.0.zip",
+          "sha256": "1d34a7bc31950907b798274b37918127f2d3dbf10b0104fce802eb876fd46740",
+          "size": 4495,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.0.1": {
+          "url": "https://apollyxnhashed.github.io/Valenced-Plugins/pool/axonyum.member-list-scroller@1.0.1.zip",
+          "sha256": "8e73e8a43b9689a61c287e833c6d84ad6eabd37dc3bde2281f0a71ddcd98c29b",
+          "size": 4624,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.0.2": {
+          "url": "https://apollyxnhashed.github.io/Valenced-Plugins/pool/axonyum.member-list-scroller@1.0.2.zip",
+          "sha256": "a16d236e6bae44d503a66629b27d8124a6399b71d47d4ab39a6c7cfb3b29f9df",
+          "size": 4437,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.0.3": {
+          "url": "https://apollyxnhashed.github.io/Valenced-Plugins/pool/axonyum.member-list-scroller@1.0.3.zip",
+          "sha256": "9a0cdbdd1c9efb7a83d0ff65d4100e9deaed1e8ffbb22eb68c7d77d2ef0b65da",
+          "size": 4481,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.0.4": {
+          "url": "https://apollyxnhashed.github.io/Valenced-Plugins/pool/axonyum.member-list-scroller@1.0.4.zip",
+          "sha256": "30815de657d7d125c9c47be7eac1a405d68dae15f00b806f3485bef5d2301e03",
+          "size": 4712,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "axonyum.search-highlighter": {
+      "name": "Search Highlighter",
+      "description": "Highlights the words and phrases you searched for in message search results and in the message preview.",
+      "author": "axonyum <921011505263149097> (https://github.com/ApollyxnHashed \"GitHub\")",
+      "icon": "MagnifyingGlassIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://apollyxnhashed.github.io/Valenced-Plugins/pool/axonyum.search-highlighter@1.0.0.zip",
+          "sha256": "d00b1a44d431bfb10fa72f49f9f7ceee3940e74497e2bb6317178c72bae988a8",
+          "size": 18096,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=352.2"
+            }
+          }
+        }
+      }
+    },
+    "axonyum.selectable-profiles": {
+      "name": "Selectable Profiles",
+      "description": "Long-press profile text to select and copy it: display name, pronouns, status and bio. Each field can be turned on or off in the settings.",
+      "author": "axonyum <921011505263149097> (https://github.com/ApollyxnHashed \"GitHub\")",
+      "icon": "PencilIcon",
+      "channels": {
+        "latest": "1.0.1"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://apollyxnhashed.github.io/Valenced-Plugins/pool/axonyum.selectable-profiles@1.0.0.zip",
+          "sha256": "723d9c5fd8fa414b4c512804c30e1118e13fe4ca68c6d9e6f783d6b03721e053",
+          "size": 3160,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.0.1": {
+          "url": "https://apollyxnhashed.github.io/Valenced-Plugins/pool/axonyum.selectable-profiles@1.0.1.zip",
+          "sha256": "fa219f039d283ebd1705f1166c0cfb7b0166032f9f6ef62b24f97cfba11a00b2",
+          "size": 3207,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "axonyum.wait-for-slot": {
+      "name": "Wait for Slot",
+      "description": "Joins a full voice channel for you the moment someone leaves and a slot opens.",
+      "author": "axonyum <921011505263149097> (https://github.com/ApollyxnHashed \"GitHub\")",
+      "contributors": [
+        "adrian <224617799434108928>"
+      ],
+      "icon": "VoiceNormalIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://apollyxnhashed.github.io/Valenced-Plugins/pool/axonyum.wait-for-slot@1.0.0.zip",
+          "sha256": "d08e90f51bf256fd97c77247ea25ba200317c0e8690ce1f93a2e795db174cc27",
+          "size": 2398,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    }
+  }
+}
