@@ -418,6 +418,30 @@
         }
       }
     },
+    "dev.zaveqo.toast-api": {
+      "name": "Toast API",
+      "description": "Provides API for custom toast notifications used by other plugins.",
+      "author": "kmmiio99o <879393496627306587> (https://github.com/sponsors/kmmiio99o \"Donations\") (https://kmmiio99o.dev \"Website\") (https://github.com/kmmiio99o \"GitHub\")",
+      "icon": "PollsIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/dev.zaveqo.toast-api@1.0.0.zip",
+          "sha256": "c07be6dca083483050b7c2a6e85f97608ef3646fc6aa0f5898d21130482377f1",
+          "size": 6511,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
     "hakuxyz.clear-urls": {
       "name": "Clear URLs",
       "description": "Strips tracking parameters from URLs you view, send, or edit.",
