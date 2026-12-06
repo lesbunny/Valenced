@@ -473,7 +473,7 @@
       "author": "bleelblep",
       "icon": "TrashIcon",
       "channels": {
-        "latest": "0.4.3"
+        "latest": "0.4.4"
       },
       "versions": {
         "0.3.1": {
@@ -501,6 +501,19 @@
               "version": "*"
             }
           }
+        },
+        "0.4.4": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.ghost-log-ng@0.4.4.zip",
+          "sha256": "bdafe1e553e20f68814d5a2a6f542c7e8815e35d428e4575800da085c42dd16c",
+          "size": 196424,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
         }
       }
     },
@@ -514,7 +527,7 @@
         "John (https://github.com/janisslsm \"GitHub\")"
       ],
       "channels": {
-        "latest": "1.3.12"
+        "latest": "1.3.13"
       },
       "versions": {
         "1.0.0": {
@@ -547,6 +560,19 @@
           "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.hide-call-buttons@1.3.12.zip",
           "sha256": "d08f23b81cf7bf8147b9fc05b7bc9796569e0c1ba3d05e546c9af6c3e06a3280",
           "size": 6325,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=350.2"
+            }
+          }
+        },
+        "1.3.13": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.hide-call-buttons@1.3.13.zip",
+          "sha256": "2aed6e9337c0413e9528e867b296e15c78ecc534620c1c0d865a558facca9d6a",
+          "size": 6446,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -729,7 +755,7 @@
       "author": "kmmiio99o, bleelblep",
       "icon": "MusicIcon",
       "channels": {
-        "latest": "1.4.0"
+        "latest": "1.4.1"
       },
       "versions": {
         "1.3.11": {
@@ -775,6 +801,19 @@
           "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.multi-scrobbler@1.4.0.zip",
           "sha256": "9e168ae4ff38e595259e160dacd96881a03c63d5c41219632d4314fbe258347d",
           "size": 32092,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.4.1": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.multi-scrobbler@1.4.1.zip",
+          "sha256": "eeba18c37bf6b44a17c2478bbabb5b736c23b1502eadf2fb53145ac4c917a47e",
+          "size": 32496,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -1233,7 +1272,7 @@
       "author": "bleelblep, Rosie, WarFade",
       "icon": "SendMessageIcon",
       "channels": {
-        "latest": "1.1.10"
+        "latest": "1.1.11"
       },
       "versions": {
         "1.0.14": {
@@ -1359,6 +1398,23 @@
           "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.send-tweaks@1.1.10.zip",
           "sha256": "662d35fe59acee88c540da5fb58aab20cbe48aab0730bb4d44fa2feeb9a1e217",
           "size": 64303,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "bleelblep.ai-core": {
+              "version": ">=1 <3",
+              "optional": true
+            }
+          }
+        },
+        "1.1.11": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.send-tweaks@1.1.11.zip",
+          "sha256": "04718a35812d4a30687447f798bfbc07887d83ca496673f736d7b97d0ed24ebc",
+          "size": 64525,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -1522,7 +1578,7 @@
       "author": "bleelblep",
       "icon": "ChatIcon",
       "channels": {
-        "latest": "0.7.29"
+        "latest": "0.7.31"
       },
       "versions": {
         "0.5.30": {
@@ -1646,6 +1702,19 @@
           "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.speech-bubbles@0.7.29.zip",
           "sha256": "89ababca58d70e253abc0e3432c3b8687174115a10d3a7dea9897c10a807af84",
           "size": 199361,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": ">=352.2"
+            }
+          }
+        },
+        "0.7.31": {
+          "url": "https://bleelblep.github.io/bleel-bazinga-repo/pool/bleelblep.speech-bubbles@0.7.31.zip",
+          "sha256": "a0cd70f6ec2f232afd8e19d5f3dcc1c9f22d62d7c91d959071a61b2b9459e4b9",
+          "size": 200930,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -2829,6 +2898,33 @@
         }
       }
     },
+    "dev.cocobo1.painter-lib": {
+      "name": "Painter",
+      "description": "Provides a library to make dynamic theming easier",
+      "author": "cocobo1 <767650984175992833> (https://cocobo1.dev \"Website\") (https://github.com/c0c0b01 \"GitHub\") (https://github.com/sponsors/c0c0b01 \"Donate\")",
+      "icon": "PaintbrushThinIcon",
+      "contributors": [
+        "kmmiio99o <879393496627306587> (https://github.com/kmmiio99o \"GitHub\")"
+      ],
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/dev.cocobo1.painter-lib@1.0.0.zip",
+          "sha256": "80a1a7563416185059501b0e1cd6b80c9cca591d84cbda5f72117610c29a92d2",
+          "size": 22250,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
     "dev.cocobo1.petpet": {
       "name": "PetPet",
       "description": "pet anyone with /petpet",
@@ -2886,6 +2982,36 @@
             },
             "dev.cocobo1.command-lib": {
               "version": ">=2 <3"
+            }
+          }
+        }
+      }
+    },
+    "dev.cocobo1.shapecord": {
+      "name": "ShapeCord",
+      "description": "Customizes Discord's UI with circles or squares",
+      "author": "cocobo1 <767650984175992833> (https://cocobo1.dev \"Website\") (https://github.com/c0c0b01 \"GitHub\") (https://github.com/sponsors/c0c0b01 \"Donate\")",
+      "icon": "ServerGridIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/dev.cocobo1.shapecord@1.0.0.zip",
+          "sha256": "e1112389e08f4b8c6ebee0555a3de60132550ca46bd3c33238d357bceabb5594",
+          "size": 8756,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {
+              "version": "*"
+            },
+            "dev.cocobo1.painter-lib": {
+              "version": ">=1 <2"
             }
           }
         }

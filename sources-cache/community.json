@@ -201,6 +201,33 @@
         }
       }
     },
+    "dev.cocobo1.painter-lib": {
+      "name": "Painter",
+      "description": "Provides a library to make dynamic theming easier",
+      "author": "cocobo1 <767650984175992833> (https://cocobo1.dev \"Website\") (https://github.com/c0c0b01 \"GitHub\") (https://github.com/sponsors/c0c0b01 \"Donate\")",
+      "contributors": [
+        "kmmiio99o <879393496627306587> (https://github.com/kmmiio99o \"GitHub\")"
+      ],
+      "icon": "PaintbrushThinIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/dev.cocobo1.painter-lib@1.0.0.zip",
+          "sha256": "80a1a7563416185059501b0e1cd6b80c9cca591d84cbda5f72117610c29a92d2",
+          "size": 22250,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
     "dev.cocobo1.petpet": {
       "name": "PetPet",
       "description": "pet anyone with /petpet",
@@ -258,6 +285,36 @@
             },
             "dev.cocobo1.command-lib": {
               "version": ">=2 <3"
+            }
+          }
+        }
+      }
+    },
+    "dev.cocobo1.shapecord": {
+      "name": "ShapeCord",
+      "description": "Customizes Discord's UI with circles or squares",
+      "author": "cocobo1 <767650984175992833> (https://cocobo1.dev \"Website\") (https://github.com/c0c0b01 \"GitHub\") (https://github.com/sponsors/c0c0b01 \"Donate\")",
+      "icon": "ServerGridIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://community.valenced.app/pool/dev.cocobo1.shapecord@1.0.0.zip",
+          "sha256": "e1112389e08f4b8c6ebee0555a3de60132550ca46bd3c33238d357bceabb5594",
+          "size": 8756,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {
+              "version": "*"
+            },
+            "dev.cocobo1.painter-lib": {
+              "version": ">=1 <2"
             }
           }
         }
