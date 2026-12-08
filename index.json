@@ -4165,7 +4165,7 @@
       "author": "dxckie (https://github.com/dxckie-cell \"GitHub\")",
       "icon": "ReactionIcon",
       "channels": {
-        "latest": "1.0.15"
+        "latest": "1.0.16"
       },
       "versions": {
         "1.0.0": {
@@ -4250,6 +4250,19 @@
           "url": "https://dxckie-cell.github.io/valenced-plugins/pool/dxckie.mahiro-oyama@1.0.15.zip",
           "sha256": "11090ca065c61d53aa7c8ec50e1685b9458f3ddff5931af3641cdf4806447ab5",
           "size": 799977,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1.0 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.0.16": {
+          "url": "https://dxckie-cell.github.io/valenced-plugins/pool/dxckie.mahiro-oyama@1.0.16.zip",
+          "sha256": "435f42d16fe583fe410386840f2c03726d0cc4a5742fa95a0959cdb807748f3a",
+          "size": 800411,
           "dependencies": {
             "valenced.api": {
               "version": ">=1.0 <2"
@@ -5680,7 +5693,7 @@
     },
     "dxckie.picture-links": {
       "name": "Picture Links+",
-      "description": "Tap profile pictures, profile banners, and server icons and banners to view them full size.",
+      "description": "No longer maintained. Please switch to Bleelblep's Picture Links.",
       "author": "dxckie <772390964471791630> (https://github.com/dxckie-cell \"GitHub\")",
       "icon": "LinkIcon",
       "contributors": [
@@ -5688,7 +5701,7 @@
         "Rico040 (https://github.com/Rico040 \"GitHub\")"
       ],
       "channels": {
-        "latest": "1.0.13"
+        "latest": "1.1.1"
       },
       "versions": {
         "1.0.0": {
@@ -5864,6 +5877,32 @@
           "url": "https://dxckie-cell.github.io/valenced-plugins/pool/dxckie.picture-links@1.0.13.zip",
           "sha256": "459949ea29f82f62d0f732a5010746c8b395a87c8dff13a36574a5dd6fbf6f25",
           "size": 4051,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.1.0": {
+          "url": "https://dxckie-cell.github.io/valenced-plugins/pool/dxckie.picture-links@1.1.0.zip",
+          "sha256": "161e90c18137cdf0a2bae138d0c3932d403a547826ba5147d7b79ade1a3f3870",
+          "size": 4995,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.1.1": {
+          "url": "https://dxckie-cell.github.io/valenced-plugins/pool/dxckie.picture-links@1.1.1.zip",
+          "sha256": "7f3bd31c9699de052e2aef5495f3117f74b05d47a2494e08693cc50a6edb6802",
+          "size": 5052,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
