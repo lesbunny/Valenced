@@ -3,6 +3,33 @@
   "name": "Axonyum's Plugins",
   "description": "Valenced plugins created by Axonyum.",
   "plugins": {
+    "axonyum.better-medias": {
+      "name": "Better Medias",
+      "description": "Videos, audio files and voice messages keep playing in the background and with the screen locked. Play/pause and a seek bar in your notifications, Picture-in-Picture for videos, several things playing at once, and videos that keep playing while you move between chats. Each has its own switch.",
+      "author": "axonyum <921011505263149097> (https://github.com/ApollyxnHashed \"GitHub\")",
+      "contributors": [
+        "MarkLong0467 (https://github.com/MarkLong0467 \"GitHub\")"
+      ],
+      "icon": "VideoIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://apollyxnhashed.github.io/Valenced-Plugins/pool/axonyum.better-medias@1.0.0.zip",
+          "sha256": "3b8f36068d02bde07c648ba62ca36ac1917b888f849e0452498092c67c5dc2e3",
+          "size": 44437,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
     "axonyum.better-volume": {
       "name": "Better Volume",
       "description": "Set a user's call volume with +/- buttons or by typing a number, and go above the stock 200% limit.",
